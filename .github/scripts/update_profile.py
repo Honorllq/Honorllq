@@ -17,6 +17,7 @@ query($login: String!, $endCursor: String) {
       totalCount
       pageInfo { hasNextPage endCursor }
       nodes {
+        id
         number
         mergedAt
         repository { nameWithOwner visibility stargazerCount }
@@ -47,7 +48,8 @@ def merged_prs():
     if (
         not connections
         or connections[-1]["pageInfo"]["hasNextPage"]
-        or len(items) != connections[0]["totalCount"]
+        or any(page["totalCount"] != len(items) for page in connections)
+        or len({pr["id"] for pr in items}) != len(items)
     ):
         raise RuntimeError("Incomplete GitHub response. Keeping the current table.")
     return items
