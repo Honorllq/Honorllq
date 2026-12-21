@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Test contribution filtering and README updates
+        run: python3 -m unittest discover -s .github/scripts -p "test_*.py"
       - name: Fetch merged pull requests and render the table
         env:
           GH_TOKEN: ${{ github.token }}
