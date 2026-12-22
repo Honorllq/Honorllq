@@ -1,5 +1,6 @@
 """Refresh the public contribution table with GitHub CLI."""
 
+import html
 import json
 import subprocess
 from collections import defaultdict
@@ -19,6 +20,7 @@ query($login: String!, $endCursor: String) {
       nodes {
         id
         number
+        title
         mergedAt
         repository { nameWithOwner visibility stargazerCount }
       }
@@ -55,6 +57,14 @@ def merged_prs():
     return items
 
 
+def pr_link(url, pr):
+    number = pr["number"]
+    title = html.escape(" ".join(pr["title"].splitlines()))
+    # Keep the Markdown title inside one link and one table cell.
+    title = title.replace("|", "&#124;").replace("\\", "&#92;")
+    return f'[#{number}]({url}/pull/{number} "{title}")'
+
+
 def table(items):
     projects = defaultdict(dict)
     stars = {}
@@ -65,7 +75,7 @@ def table(items):
         name = repo["nameWithOwner"]
         if name.split("/")[0].casefold() == USER.casefold():
             continue
-        projects[name][pr["number"]] = pr["mergedAt"]
+        projects[name][pr["number"]] = pr
         stars[name] = repo["stargazerCount"]
 
     rows = ["| Project | Stars | Merged | PRs |", "| :--- | ---: | ---: | :--- |"]
@@ -73,8 +83,8 @@ def table(items):
         url = f"https://github.com/{name}"
         label = NAMES.get(name, name.split("/")[1])
         prs = projects[name]
-        numbers = sorted(prs, key=lambda n: (prs[n], n), reverse=True)
-        links = ", ".join(f"[#{n}]({url}/pull/{n})" for n in numbers)
+        numbers = sorted(prs, key=lambda n: (prs[n]["mergedAt"], n), reverse=True)
+        links = ", ".join(pr_link(url, prs[n]) for n in numbers)
         search = f"{url}/pulls?q=is%3Apr+is%3Amerged+author%3A{USER}"
         rows.append(
             f"| [{label}]({url}) | {stars[name]:,} | [{len(prs)}]({search}) | {links} |"

@@ -19,6 +19,7 @@ def page(total, *ids, more=False):
 def contribution(number, name="org/tool", visibility="PUBLIC", merged="2026-12-01"):
     return {
         "number": number,
+        "title": f"Fix issue {number}",
         "mergedAt": merged,
         "repository": {
             "nameWithOwner": name,
@@ -40,8 +41,20 @@ class ProfilePublicationTest(unittest.TestCase):
             ]
         )
         self.assertEqual(len(content.splitlines()), 3)
-        self.assertIn("[#1](https://github.com/org/tool/pull/1)", content)
+        self.assertIn('[#1](https://github.com/org/tool/pull/1 "Fix issue 1")', content)
+        self.assertNotIn("Fix issue 2", content)
         self.assertEqual(content.count("/pull/"), 1)
+
+    def test_pr_title_cannot_split_the_table_or_end_the_link(self):
+        pr = contribution(42)
+        pr["title"] = 'Fix "A | B" & <C>\n[link](url) \\'
+        row = table([pr]).splitlines()[-1]
+        self.assertEqual(row.count("|"), 5)
+        self.assertIn(
+            "[#42](https://github.com/org/tool/pull/42 "
+            '"Fix &quot;A &#124; B&quot; &amp; &lt;C&gt; [link](url) &#92;")',
+            row,
+        )
 
     def test_refresh_keeps_surrounding_text_and_orders_unique_merges(self):
         older = contribution(10)
