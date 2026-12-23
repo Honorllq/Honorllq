@@ -2,6 +2,7 @@
 
 import html
 import json
+import re
 import subprocess
 from collections import defaultdict
 from pathlib import Path
@@ -89,9 +90,25 @@ def table(items):
         rows.append(
             f"| [{label}]({url}) | {stars[name]:,} | [{len(prs)}]({search}) | {links} |"
         )
-    print(
-        f"{sum(map(len, projects.values()))} merged PRs in {len(projects)} public projects"
-    )
+    total = sum(map(len, projects.values()))
+    print(f"{total} merged PRs in {len(projects)} public projects")
+    if projects:
+        date, name, number = max(
+            (pr["mergedAt"], name, number)
+            for name, prs in projects.items()
+            for number, pr in prs.items()
+        )
+        label = NAMES.get(name, name.split("/")[1])
+        title = html.escape(" ".join(projects[name][number]["title"].splitlines()))
+        title = re.sub(r"([\\`*_\[\]~])", r"\\\1", title)
+        rows[:0] = [
+            f"**{total} merged PR{'s' if total != 1 else ''}** across "
+            f"**{len(projects)} project{'s' if len(projects) != 1 else ''}**",
+            "",
+            f"Latest merge · {date[:10]} · [{label} #{number} · {title}]"
+            f"(https://github.com/{name}/pull/{number})",
+            "",
+        ]
     return "\n".join(rows)
 
 

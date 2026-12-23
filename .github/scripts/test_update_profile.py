@@ -40,10 +40,39 @@ class ProfilePublicationTest(unittest.TestCase):
                 contribution(5, merged=None),
             ]
         )
-        self.assertEqual(len(content.splitlines()), 3)
+        rows = content[content.index("| Project |") :]
+        self.assertEqual(len(rows.splitlines()), 3)
+        self.assertEqual(rows.count("/pull/"), 1)
         self.assertIn('[#1](https://github.com/org/tool/pull/1 "Fix issue 1")', content)
-        self.assertNotIn("Fix issue 2", content)
-        self.assertEqual(content.count("/pull/"), 1)
+        self.assertIn("**1 merged PR** across **1 project**", content)
+        for number in range(2, 6):
+            self.assertNotIn(f"Fix issue {number}", content)
+            self.assertNotIn(f"/pull/{number}", content)
+
+    def test_summary_uses_latest_public_merge_even_in_smaller_project(self):
+        latest = contribution(7, "embeddings-benchmark/mteb", merged="2026-12-05")
+        latest["title"] = "Fix [a](bad)\n& <test> `cache`"
+        content = table(
+            [
+                latest,
+                contribution(42),
+                contribution(41),
+                contribution(43, visibility="PRIVATE", merged="2026-12-06"),
+                contribution(44, "Honorllq/tool", merged="2026-12-07"),
+                latest,
+            ]
+        )
+        summary = content.split("| Project |")[0]
+        self.assertIn("**3 merged PRs** across **2 projects**", summary)
+        self.assertIn(
+            r"[MTEB #7 · Fix \[a\](bad) &amp; &lt;test&gt; \`cache\`]"
+            "(https://github.com/embeddings-benchmark/mteb/pull/7)",
+            summary,
+        )
+
+    def test_no_latest_merge_without_eligible_results(self):
+        self.assertEqual(table([contribution(1, visibility="PRIVATE")]), table([]))
+        self.assertNotIn("Latest", table([]))
 
     def test_pr_title_cannot_split_the_table_or_end_the_link(self):
         pr = contribution(42)
