@@ -70,6 +70,16 @@ class ProfilePublicationTest(unittest.TestCase):
             summary,
         )
 
+    def test_latest_merge_uses_beijing_date_across_midnight(self):
+        for timestamp, expected in [
+            ("2026-12-23T15:59:59Z", "2026-12-23"),
+            ("2026-12-23T16:04:59Z", "2026-12-24"),
+            ("2026-12-31T16:00:00Z", "2027-01-01"),
+        ]:
+            with self.subTest(timestamp=timestamp):
+                content = table([contribution(4290, merged=timestamp)])
+                self.assertIn(f"Latest merge · {expected} (UTC+8) ·", content)
+
     def test_no_latest_merge_without_eligible_results(self):
         self.assertEqual(table([contribution(1, visibility="PRIVATE")]), table([]))
         self.assertNotIn("Latest", table([]))

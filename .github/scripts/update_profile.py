@@ -5,10 +5,12 @@ import json
 import re
 import subprocess
 from collections import defaultdict
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 
 USER = "Honorllq"
+BEIJING = timezone(timedelta(hours=8))
 NAMES = {"embeddings-benchmark/mteb": "MTEB", "stablyai/orca": "Orca"}
 START = "<!-- contributions:start -->"
 END = "<!-- contributions:end -->"
@@ -93,10 +95,15 @@ def table(items):
     total = sum(map(len, projects.values()))
     print(f"{total} merged PRs in {len(projects)} public projects")
     if projects:
-        date, name, number = max(
+        merged_at, name, number = max(
             (pr["mergedAt"], name, number)
             for name, prs in projects.items()
             for number, pr in prs.items()
+        )
+        date = (
+            datetime.fromisoformat(merged_at.replace("Z", "+00:00"))
+            .astimezone(BEIJING)
+            .date()
         )
         label = NAMES.get(name, name.split("/")[1])
         title = html.escape(" ".join(projects[name][number]["title"].splitlines()))
@@ -105,7 +112,7 @@ def table(items):
             f"**{total} merged PR{'s' if total != 1 else ''}** across "
             f"**{len(projects)} project{'s' if len(projects) != 1 else ''}**",
             "",
-            f"Latest merge · {date[:10]} · [{label} #{number} · {title}]"
+            f"Latest merge · {date} (UTC+8) · [{label} #{number} · {title}]"
             f"(https://github.com/{name}/pull/{number})",
             "",
         ]
