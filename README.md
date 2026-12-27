@@ -1,9 +1,9 @@
 ## Open Source Contributions
 
 <!-- contributions:start -->
-**32 merged PRs** across **8 projects**
+**33 merged PRs** across **9 projects**
 
-Latest merge · 2026-12-26 (UTC+8) · [paca #1184 · docs: match bundled RustFS upload URLs to the public web origin](https://github.com/Paca-AI/paca/pull/1184)
+Latest merge · 2026-12-27 (UTC+8) · [mq #3346 · 📝 docs(help): add executable Markdown node examples](https://github.com/harehare/mq/pull/3346)
 
 | Project | Stars | Merged | PRs |
 | :--- | ---: | ---: | :--- |
@@ -11,8 +11,9 @@ Latest merge · 2026-12-26 (UTC+8) · [paca #1184 · docs: match bundled RustFS 
 | [sentence-transformers](https://github.com/huggingface/sentence-transformers) | 19,430 | [2](https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#4641](https://github.com/huggingface/sentence-transformers/pull/4641 "Avoid duplicate evaluator CSV columns for repeated similarity names"), [#4642](https://github.com/huggingface/sentence-transformers/pull/4642 "Reject empty sentence pairs before MSE evaluation") |
 | [Orca](https://github.com/stablyai/orca) | 215,276 | [1](https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#72894](https://github.com/stablyai/orca/pull/72894 "fix(jira): resolve moved issues from their old keys and links") |
 | [sktime](https://github.com/sktime/sktime) | 10,163 | [1](https://github.com/sktime/sktime/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#12329](https://github.com/sktime/sktime/pull/12329 "[DOC] Show how to compute distances between unequal-length time series") |
-| [evalscope](https://github.com/modelscope/evalscope) | 3,866 | [1](https://github.com/modelscope/evalscope/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#2538](https://github.com/modelscope/evalscope/pull/2538 "fix(perf): preserve complete embedding requests from line_by_line") |
-| [any-llm](https://github.com/mozilla-ai/any-llm) | 2,290 | [1](https://github.com/mozilla-ai/any-llm/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1861](https://github.com/mozilla-ai/any-llm/pull/1861 "fix(mistral): preserve supported reasoning effort for Large 4") |
+| [evalscope](https://github.com/modelscope/evalscope) | 3,867 | [1](https://github.com/modelscope/evalscope/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#2538](https://github.com/modelscope/evalscope/pull/2538 "fix(perf): preserve complete embedding requests from line_by_line") |
+| [any-llm](https://github.com/mozilla-ai/any-llm) | 2,291 | [1](https://github.com/mozilla-ai/any-llm/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1861](https://github.com/mozilla-ai/any-llm/pull/1861 "fix(mistral): preserve supported reasoning effort for Large 4") |
 | [paca](https://github.com/Paca-AI/paca) | 2,237 | [1](https://github.com/Paca-AI/paca/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1184](https://github.com/Paca-AI/paca/pull/1184 "docs: match bundled RustFS upload URLs to the public web origin") |
 | [otari](https://github.com/mozilla-ai/otari) | 1,150 | [1](https://github.com/mozilla-ai/otari/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#4290](https://github.com/mozilla-ai/otari/pull/4290 "fix(files): forward images to Mistral 5 Flash and Nano") |
+| [mq](https://github.com/harehare/mq) | 1,103 | [1](https://github.com/harehare/mq/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#3346](https://github.com/harehare/mq/pull/3346 "📝 docs(help): add executable Markdown node examples") |
 <!-- contributions:end -->
