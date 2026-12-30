@@ -1,66 +1,346 @@
-## Open Source Contributions
+<p align="center">
+  <picture><source media="(max-width: 600px)" srcset="./assets/sky-mobile.svg"><img src="./assets/sky.svg" width="100%" alt="Honorllq · LLM post-training and evaluation · An observatory under the northern lights"></picture>
+</p>
+
+<p align="center">
+  <a href="#user-content-merge-log"><picture><source media="(max-width: 600px)" srcset="./assets/log-mobile.svg"><img src="./assets/log.svg" width="100%" alt="Contribution log · Jump to my merged pull requests"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ludwig-ai/ludwig/pull/4339"><picture><source media="(max-width: 600px)" srcset="./assets/projects/ludwig-mobile.svg"><img src="./assets/projects/ludwig.svg" width="55%" alt="Ludwig · Stabilize GRPO reward normalization and KL divergence in low precision"></picture></a>
+  <a href="https://github.com/embeddings-benchmark/mteb/pull/6487"><picture><source media="(max-width: 600px)" srcset="./assets/projects/mteb-mobile.svg"><img src="./assets/projects/mteb.svg" width="43%" alt="MTEB · Resume missing subsets in cached evaluations"></picture></a><br>
+  <a href="https://github.com/openclaw/openclaw/pull/227180"><picture><source media="(max-width: 600px)" srcset="./assets/projects/openclaw-mobile.svg"><img src="./assets/projects/openclaw.svg" width="43%" alt="OpenClaw · Cancel pending child placement when a parent session stops"></picture></a>
+  <a href="https://github.com/stablyai/orca/pull/72894"><picture><source media="(max-width: 600px)" srcset="./assets/projects/orca-mobile.svg"><img src="./assets/projects/orca.svg" width="55%" alt="Orca · Look up moved Jira issues by old keys and links"></picture></a><br>
+  <a href="https://github.com/modelscope/FunASR/pull/4498"><picture><source media="(max-width: 600px)" srcset="./assets/projects/funasr-mobile.svg"><img src="./assets/projects/funasr.svg" width="55%" alt="FunASR · Average the latest checkpoints when ranking is unavailable"></picture></a>
+  <a href="https://github.com/ultralytics/ultralytics/pull/28061"><picture><source media="(max-width: 600px)" srcset="./assets/projects/ultralytics-mobile.svg"><img src="./assets/projects/ultralytics.svg" width="43%" alt="Ultralytics · Filter NumPy detections with a PyTorch mask"></picture></a><br>
+  <a href="https://github.com/mlfoundations/open_clip/pull/1343"><picture><source media="(max-width: 600px)" srcset="./assets/projects/openclip-mobile.svg"><img src="./assets/projects/openclip.svg" width="43%" alt="OpenCLIP · Keep zero-shot weights finite when prompt embeddings cancel"></picture></a>
+  <a href="https://github.com/huggingface/sentence-transformers/pull/4776"><picture><source media="(max-width: 600px)" srcset="./assets/projects/sentence-mobile.svg"><img src="./assets/projects/sentence.svg" width="55%" alt="Sentence Transformers · Reject empty multi-vector distillation evaluation batches"></picture></a>
+</p>
+
+<a name="merge-log"></a>
+
+## <picture><img src="./assets/icons/crystal.svg" width="28" align="absmiddle" alt=""></picture> Open source
 
 <!-- contributions:start -->
-**103 merged PRs** across **56 projects**
+**105 merged PRs** across **56 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
 
-Latest merge · 2026-12-30 (UTC+8) · [FunASR #4488 · fix(metrics): reject conflicting labels for the same speaker verification trial](https://github.com/modelscope/FunASR/pull/4488)
+Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the latest saved steps when ranking is unavailable](https://github.com/modelscope/FunASR/pull/4498)
 
-| Project | Stars | Merged | PRs |
-| :--- | ---: | ---: | :--- |
-| [MTEB](https://github.com/embeddings-benchmark/mteb) | 3,565 | [25](https://github.com/embeddings-benchmark/mteb/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#6697](https://github.com/embeddings-benchmark/mteb/pull/6697 "fix: keep scores from repeated task selections in select_tasks"), [#6503](https://github.com/embeddings-benchmark/mteb/pull/6503 "ci: serialize GitHub Pages deployments"), [#6504](https://github.com/embeddings-benchmark/mteb/pull/6504 "ci: use the locked hf CLI for leaderboard updates"), [#6487](https://github.com/embeddings-benchmark/mteb/pull/6487 "fix: resume missing subsets represented by NaN in cached results"), [#6467](https://github.com/embeddings-benchmark/mteb/pull/6467 "fix: avoid appending an unchanged model card results table twice"), [#6466](https://github.com/embeddings-benchmark/mteb/pull/6466 "fix: require --model-name in create-model-results"), [#6453](https://github.com/embeddings-benchmark/mteb/pull/6453 "fix: exclude missing subset scores from Hub task exports"), [#6452](https://github.com/embeddings-benchmark/mteb/pull/6452 "fix: check the dataset revision when resuming null subset scores"), [#6451](https://github.com/embeddings-benchmark/mteb/pull/6451 "fix: check the Hub item type when syncing benchmark datasets"), [#6450](https://github.com/embeddings-benchmark/mteb/pull/6450 "fix: preserve saved results when JSON serialization fails"), [#6449](https://github.com/embeddings-benchmark/mteb/pull/6449 "fix: load plain results under cache roots named experiments"), [#6448](https://github.com/embeddings-benchmark/mteb/pull/6448 "fix: reject mixed benchmark and task filters in either order"), [#6446](https://github.com/embeddings-benchmark/mteb/pull/6446 "fix: escape task metadata in LaTeX exports without escaping citations"), [#6445](https://github.com/embeddings-benchmark/mteb/pull/6445 "fix: avoid invalid division for empty label sets in hamming_score"), [#6444](https://github.com/embeddings-benchmark/mteb/pull/6444 "docs: use mteb.evaluate in generated benchmark cards"), [#6443](https://github.com/embeddings-benchmark/mteb/pull/6443 "fix: keep registered task order when listing benchmarks"), [#6442](https://github.com/embeddings-benchmark/mteb/pull/6442 "fix: reject a bare revision string in BenchmarkResults.select_models"), [#6429](https://github.com/embeddings-benchmark/mteb/pull/6429 "fix: keep the evaluated dataset revision in Hub exports"), [#6440](https://github.com/embeddings-benchmark/mteb/pull/6440 "fix: preserve columns when exporting an empty task selection"), [#6433](https://github.com/embeddings-benchmark/mteb/pull/6433 "fix: preserve historical MTEB versions when converting and merging results"), [#6428](https://github.com/embeddings-benchmark/mteb/pull/6428 "fix: reuse task iterators across model submissions"), [#6427](https://github.com/embeddings-benchmark/mteb/pull/6427 "docs: show split overlap in the task overview"), [#6423](https://github.com/embeddings-benchmark/mteb/pull/6423 "docs: link superseded tasks to their replacements in the overview"), [#6421](https://github.com/embeddings-benchmark/mteb/pull/6421 "fix: keep an explicit empty task selection empty in get_tasks"), [#6417](https://github.com/embeddings-benchmark/mteb/pull/6417 "fix: accept task names in BenchmarkResults.select_tasks") |
-| [FunASR](https://github.com/modelscope/FunASR) | 21,517 | [3](https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#4488](https://github.com/modelscope/FunASR/pull/4488 "fix(metrics): reject conflicting labels for the same speaker verification trial"), [#4473](https://github.com/modelscope/FunASR/pull/4473 "fix(metrics): count the first utterance in WER when one input has a UTF-8 BOM"), [#4435](https://github.com/modelscope/FunASR/pull/4435 "fix(metrics): reject non-finite speaker scores before computing minDCF") |
-| [ml-engineering](https://github.com/stas00/ml-engineering) | 19,916 | [3](https://github.com/stas00/ml-engineering/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#164](https://github.com/stas00/ml-engineering/pull/164 "Treat tmpfs dataset caches as local to each node"), [#163](https://github.com/stas00/ml-engineering/pull/163 "Shrink each selected checkpoint once in the requested directory"), [#162](https://github.com/stas00/ml-engineering/pull/162 "Show when gradient accumulation saves communication in PyTorch DDP") |
-| [sentence-transformers](https://github.com/huggingface/sentence-transformers) | 19,446 | [3](https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#4776](https://github.com/huggingface/sentence-transformers/pull/4776 "[fix] Reject empty multi-vector distillation evaluation batches"), [#4641](https://github.com/huggingface/sentence-transformers/pull/4641 "Avoid duplicate evaluator CSV columns for repeated similarity names"), [#4642](https://github.com/huggingface/sentence-transformers/pull/4642 "Reject empty sentence pairs before MSE evaluation") |
-| [sdnext](https://github.com/vladmandic/sdnext) | 7,421 | [3](https://github.com/vladmandic/sdnext/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#5372](https://github.com/vladmandic/sdnext/pull/5372 "fix(cli): honor the requested frame rate and end trim in video extraction"), [#5370](https://github.com/vladmandic/sdnext/pull/5370 "fix(cli): keep the last image inside a fixed-size grid with borders"), [#5371](https://github.com/vladmandic/sdnext/pull/5371 "test(cli): include the response body in the sdapi info fixture") |
-| [wenet](https://github.com/wenet-e2e/wenet) | 5,266 | [3](https://github.com/wenet-e2e/wenet/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#2956](https://github.com/wenet-e2e/wenet/pull/2956 "[tools] Keep Unicode tags intact in WER and CER character mode"), [#2947](https://github.com/wenet-e2e/wenet/pull/2947 "[runtime/gpu] Score hotword predictions with no matches and continue to the next file"), [#2918](https://github.com/wenet-e2e/wenet/pull/2918 "[tools] Keep utterance IDs readable in verbose WER and CER alignments") |
-| [FLAML](https://github.com/microsoft/FLAML) | 4,446 | [3](https://github.com/microsoft/FLAML/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1785](https://github.com/microsoft/FLAML/pull/1785 "Fix the NLTK tokenizer download for summarization"), [#1752](https://github.com/microsoft/FLAML/pull/1752 "test: run panel forecasting without downloading Stallion data"), [#1751](https://github.com/microsoft/FLAML/pull/1751 "test: run multivariate energy forecasting tests without downloading a CSV") |
-| [OnnxSlim](https://github.com/inisis/OnnxSlim) | 528 | [3](https://github.com/inisis/OnnxSlim/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#456](https://github.com/inisis/OnnxSlim/pull/456 "Keep Dropout when training is possible or the mask is used"), [#441](https://github.com/inisis/OnnxSlim/pull/441 "Keep MatMul weights lazy when the bias prevents Gemm fusion"), [#440](https://github.com/inisis/OnnxSlim/pull/440 "Preserve scalar rank in generated ONNX Runtime inputs") |
-| [ultralytics](https://github.com/ultralytics/ultralytics) | 64,640 | [2](https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#28079](https://github.com/ultralytics/ultralytics/pull/28079 "Fix plotting and saving predictions on rotated NumPy images"), [#28061](https://github.com/ultralytics/ultralytics/pull/28061 "Fix wrong detections when filtering NumPy results with a PyTorch mask") |
-| [open_clip](https://github.com/mlfoundations/open_clip) | 14,349 | [2](https://github.com/mlfoundations/open_clip/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1363](https://github.com/mlfoundations/open_clip/pull/1363 "Use the same WebDataset image and text keys for filtering and renaming"), [#1343](https://github.com/mlfoundations/open_clip/pull/1343 "fix(eval): keep zero-shot weights finite when prompt embeddings cancel") |
-| [ludwig](https://github.com/ludwig-ai/ludwig) | 11,797 | [2](https://github.com/ludwig-ai/ludwig/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#4339](https://github.com/ludwig-ai/ludwig/pull/4339 "fix(preference): stabilize GRPO reward normalization and KL in low precision"), [#4334](https://github.com/ludwig-ai/ludwig/pull/4334 "fix(preference): keep ignored logits out of response scores and gradients") |
-| [IQA-PyTorch](https://github.com/chaofengc/IQA-PyTorch) | 3,470 | [2](https://github.com/chaofengc/IQA-PyTorch/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#344](https://github.com/chaofengc/IQA-PyTorch/pull/344 "fix(benchmark): keep valid score and MOS pairs when a batch contains NaN"), [#343](https://github.com/chaofengc/IQA-PyTorch/pull/343 "fix(bapps): register the 2AFC metric and score ties consistently") |
-| [pyts](https://github.com/johannfaouzi/pyts) | 1,885 | [2](https://github.com/johannfaouzi/pyts/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#250](https://github.com/johannfaouzi/pyts/pull/250 "Preserve entropy bin splits when the midpoint rounds up or overflows"), [#241](https://github.com/johannfaouzi/pyts/pull/241 "Validate and rescale MultivariateClassifier voting weights") |
-| [sample-factory](https://github.com/alex-petrenko/sample-factory) | 1,036 | [2](https://github.com/alex-petrenko/sample-factory/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#363](https://github.com/alex-petrenko/sample-factory/pull/363 "Keep masked actions out of Gumbel-max sampling"), [#360](https://github.com/alex-petrenko/sample-factory/pull/360 "Pool the last available frames when MaxAndSkipEnv stops early") |
-| [Repo2RLEnv](https://github.com/huggingface/Repo2RLEnv) | 918 | [2](https://github.com/huggingface/Repo2RLEnv/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#433](https://github.com/huggingface/Repo2RLEnv/pull/433 "log_parsers: keep spaces in pytest subtest paths"), [#396](https://github.com/huggingface/Repo2RLEnv/pull/396 "pr_runtime: target Go packages before test binary arguments") |
-| [dingo](https://github.com/MigoXLab/dingo) | 773 | [2](https://github.com/MigoXLab/dingo/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#597](https://github.com/MigoXLab/dingo/pull/597 "fix(retrieval): average MTEB scores across subsets and splits"), [#584](https://github.com/MigoXLab/dingo/pull/584 "fix(retrieval): keep non-Latin letters in title matching") |
-| [Rankify](https://github.com/DataScienceUIBK/Rankify) | 684 | [2](https://github.com/DataScienceUIBK/Rankify/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#198](https://github.com/DataScienceUIBK/Rankify/pull/198 "Keep all answer aliases when computing BERTScore"), [#178](https://github.com/DataScienceUIBK/Rankify/pull/178 "fix(metrics): use the closest reference length for BLEU brevity penalties") |
-| [openclaw](https://github.com/openclaw/openclaw) | 397,069 | [1](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#227180](https://github.com/openclaw/openclaw/pull/227180 "fix: cancel pending child placement when the parent session stops") |
-| [Orca](https://github.com/stablyai/orca) | 224,214 | [1](https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#72894](https://github.com/stablyai/orca/pull/72894 "fix(jira): resolve moved issues from their old keys and links") |
-| [ragflow](https://github.com/infiniflow/ragflow) | 96,874 | [1](https://github.com/infiniflow/ragflow/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#24483](https://github.com/infiniflow/ragflow/pull/24483 "docs(api): describe the pending chunk returned by add requests") |
-| [yolov5](https://github.com/ultralytics/yolov5) | 58,399 | [1](https://github.com/ultralytics/yolov5/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#13967](https://github.com/ultralytics/yolov5/pull/13967 "Handle background-only validation with no detections") |
-| [edge-tts](https://github.com/rany2/edge-tts) | 13,028 | [1](https://github.com/rany2/edge-tts/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#573](https://github.com/rany2/edge-tts/pull/573 "fix: read --file only once when detecting the text encoding") |
-| [WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) | 11,505 | [1](https://github.com/QuentinFuxa/WhisperLiveKit/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#560](https://github.com/QuentinFuxa/WhisperLiveKit/pull/560 "Treat straight single quotes as punctuation outside words in WER") |
-| [sktime](https://github.com/sktime/sktime) | 10,175 | [1](https://github.com/sktime/sktime/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#12329](https://github.com/sktime/sktime/pull/12329 "[DOC] Show how to compute distances between unequal-length time series") |
-| [folium](https://github.com/python-visualization/folium) | 7,426 | [1](https://github.com/python-visualization/folium/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#2506](https://github.com/python-visualization/folium/pull/2506 "Handle null properties when styling TopoJson layers") |
-| [data-juicer](https://github.com/datajuicer/data-juicer) | 7,368 | [1](https://github.com/datajuicer/data-juicer/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1702](https://github.com/datajuicer/data-juicer/pull/1702 "fix(mapper): preserve text after LaTeX line breaks before appendix names") |
-| [FunClip](https://github.com/modelscope/FunClip) | 6,748 | [1](https://github.com/modelscope/FunClip/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#325](https://github.com/modelscope/FunClip/pull/325 "Keep 1.25 and 125 distinct when selecting transcript clips") |
-| [pylint](https://github.com/pylint-dev/pylint) | 5,761 | [1](https://github.com/pylint-dev/pylint/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#12275](https://github.com/pylint-dev/pylint/pull/12275 "Isolate the Windows initializer test from package precedence checks") |
-| [sahi](https://github.com/obss/sahi) | 5,671 | [1](https://github.com/obss/sahi/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1678](https://github.com/obss/sahi/pull/1678 "fix(annotation): 🐛 prevent overflow when converting COCO boxes to corner coordinates") |
-| [RecBole](https://github.com/RUCAIBox/RecBole) | 4,652 | [1](https://github.com/RUCAIBox/RecBole/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#2249](https://github.com/RUCAIBox/RecBole/pull/2249 "Fix KGAT initialization by normalizing the existing COO graph") |
-| [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) | 4,545 | [1](https://github.com/EvolvingLMMs-Lab/lmms-eval/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#2114](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2114 "docs: align the AIR-Bench and SEED-Bench examples with bundled tasks") |
-| [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) | 4,528 | [1](https://github.com/open-compass/VLMEvalKit/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#2025](https://github.com/open-compass/VLMEvalKit/pull/2025 "[Fix] Keep MMLongBench DocumentQA judge scores on the binary scale") |
-| [evalscope](https://github.com/modelscope/evalscope) | 3,880 | [1](https://github.com/modelscope/evalscope/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#2538](https://github.com/modelscope/evalscope/pull/2538 "fix(perf): preserve complete embedding requests from line_by_line") |
-| [sumy](https://github.com/miso-belica/sumy) | 3,701 | [1](https://github.com/miso-belica/sumy/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#321](https://github.com/miso-belica/sumy/pull/321 "Handle sentence iterators in f_score") |
-| [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG) | 3,636 | [1](https://github.com/RUC-NLPIR/FlashRAG/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#309](https://github.com/RUC-NLPIR/FlashRAG/pull/309 "fix(dataset): sample Parquet rows before decoding images") |
-| [geoai](https://github.com/opengeos/geoai) | 3,575 | [1](https://github.com/opengeos/geoai/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1198](https://github.com/opengeos/geoai/pull/1198 "fix(metrics): accept bfloat16 probability maps in segmentation reports") |
-| [datasketch](https://github.com/ekzhu/datasketch) | 3,007 | [1](https://github.com/ekzhu/datasketch/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#507](https://github.com/ekzhu/datasketch/pull/507 "Restore HNSW graph state if a distance call fails during hard removal") |
-| [lume](https://github.com/lumeland/lume) | 2,323 | [1](https://github.com/lumeland/lume/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#893](https://github.com/lumeland/lume/pull/893 "Fix virtual Typst source paths on Windows") |
-| [any-llm](https://github.com/mozilla-ai/any-llm) | 2,295 | [1](https://github.com/mozilla-ai/any-llm/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1861](https://github.com/mozilla-ai/any-llm/pull/1861 "fix(mistral): preserve supported reasoning effort for Large 4") |
-| [paca](https://github.com/Paca-AI/paca) | 2,251 | [1](https://github.com/Paca-AI/paca/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1184](https://github.com/Paca-AI/paca/pull/1184 "docs: match bundled RustFS upload URLs to the public web origin") |
-| [PyPOTS](https://github.com/WenjieDu/PyPOTS) | 2,109 | [1](https://github.com/WenjieDu/PyPOTS/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1066](https://github.com/WenjieDu/PyPOTS/pull/1066 "test(grud): cover singleton axes in HDF5 samples") |
-| [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) | 2,103 | [1](https://github.com/Aratako/Irodori-TTS/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#92](https://github.com/Aratako/Irodori-TTS/pull/92 "Prevent PCM clipping when generated WAV samples exceed full scale") |
-| [memorilla](https://github.com/snap-stanford/memorilla) | 1,750 | [1](https://github.com/snap-stanford/memorilla/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#41](https://github.com/snap-stanford/memorilla/pull/41 "Count clipped token overlap in one pass per string for token F1") |
-| [cyclopts](https://github.com/BrianPugh/cyclopts) | 1,323 | [1](https://github.com/BrianPugh/cyclopts/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#1268](https://github.com/BrianPugh/cyclopts/pull/1268 "fix(help): render unnamed Flag defaults without transforming None") |
-| [TTS-Audio-Suite](https://github.com/diodiogod/TTS-Audio-Suite) | 1,322 | [1](https://github.com/diodiogod/TTS-Audio-Suite/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#410](https://github.com/diodiogod/TTS-Audio-Suite/pull/410 "Remove repeated words at aligned Qwen3 ASR chunk boundaries") |
-| [WePocketModel](https://github.com/Tencent/WePocketModel) | 1,311 | [1](https://github.com/Tencent/WePocketModel/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#50](https://github.com/Tencent/WePocketModel/pull/50 "Preserve Unicode line separators in fine-tuning JSONL records") |
-| [AntOmniEvo](https://github.com/inclusionAI/AntOmniEvo) | 1,235 | [1](https://github.com/inclusionAI/AntOmniEvo/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#69](https://github.com/inclusionAI/AntOmniEvo/pull/69 "fix(evaluator): honor unqualified AppWorld latency metrics") |
-| [otari](https://github.com/mozilla-ai/otari) | 1,159 | [1](https://github.com/mozilla-ai/otari/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#4290](https://github.com/mozilla-ai/otari/pull/4290 "fix(files): forward images to Mistral 5 Flash and Nano") |
-| [flake8-bugbear](https://github.com/PyCQA/flake8-bugbear) | 1,125 | [1](https://github.com/PyCQA/flake8-bugbear/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#815](https://github.com/PyCQA/flake8-bugbear/pull/815 "B041: recognize complex literals in dictionary keys and values") |
-| [xuance](https://github.com/agi-brain/xuance) | 1,121 | [1](https://github.com/agi-brain/xuance/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#227](https://github.com/agi-brain/xuance/pull/227 "Fix the sampling range and normalized importance weights in PerOffPolicyBuffer") |
-| [mq](https://github.com/harehare/mq) | 1,105 | [1](https://github.com/harehare/mq/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#3346](https://github.com/harehare/mq/pull/3346 "📝 docs(help): add executable Markdown node examples") |
-| [MPE2](https://github.com/Farama-Foundation/MPE2) | 708 | [1](https://github.com/Farama-Foundation/MPE2/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#111](https://github.com/Farama-Foundation/MPE2/pull/111 "Avoid NaN velocities when colliding entities share a position") |
-| [pyarabic](https://github.com/linuxscout/pyarabic) | 506 | [1](https://github.com/linuxscout/pyarabic/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#121](https://github.com/linuxscout/pyarabic/pull/121 "Keep decomposed Arabic letters together in both tokenizers") |
-| [potato](https://github.com/davidjurgens/potato) | 463 | [1](https://github.com/davidjurgens/potato/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#217](https://github.com/davidjurgens/potato/pull/217 "fix(trace-converter): keep explicit empty OpenInference retrievals") |
-| [forest](https://github.com/mikamikasuki/forest) | 330 | [1](https://github.com/mikamikasuki/forest/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#760](https://github.com/mikamikasuki/forest/pull/760 "Keep edited run configurations from relabeling previous measurements") |
-| [MotrixLab](https://github.com/Motphys/MotrixLab) | 184 | [1](https://github.com/Motphys/MotrixLab/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq) | [#308](https://github.com/Motphys/MotrixLab/pull/308 "test(fastsac): check replay coverage and transition alignment across updates (#143)") |
+<table>
+  <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
+  <tbody>
+  <tr>
+    <td valign="middle"><a href="https://github.com/embeddings-benchmark/mteb"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>MTEB</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,565</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>25 PRs</strong> merged<br><a href="https://github.com/embeddings-benchmark/mteb/pull/6697">#6697</a> fix: keep scores from repeated task selections in select_tasks</summary><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6503">#6503</a> ci: serialize GitHub Pages deployments</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6504">#6504</a> ci: use the locked hf CLI for leaderboard updates</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6487">#6487</a> fix: resume missing subsets represented by NaN in cached results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6467">#6467</a> fix: avoid appending an unchanged model card results table twice</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6466">#6466</a> fix: require --model-name in create-model-results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6453">#6453</a> fix: exclude missing subset scores from Hub task exports</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6452">#6452</a> fix: check the dataset revision when resuming null subset scores</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6451">#6451</a> fix: check the Hub item type when syncing benchmark datasets</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6450">#6450</a> fix: preserve saved results when JSON serialization fails</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6449">#6449</a> fix: load plain results under cache roots named experiments</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6448">#6448</a> fix: reject mixed benchmark and task filters in either order</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6446">#6446</a> fix: escape task metadata in LaTeX exports without escaping citations</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6445">#6445</a> fix: avoid invalid division for empty label sets in hamming_score</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6444">#6444</a> docs: use mteb.evaluate in generated benchmark cards</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6443">#6443</a> fix: keep registered task order when listing benchmarks</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6442">#6442</a> fix: reject a bare revision string in BenchmarkResults.select_models</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6429">#6429</a> fix: keep the evaluated dataset revision in Hub exports</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6440">#6440</a> fix: preserve columns when exporting an empty task selection</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6433">#6433</a> fix: preserve historical MTEB versions when converting and merging results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6428">#6428</a> fix: reuse task iterators across model submissions</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6427">#6427</a> docs: show split overlap in the task overview</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6423">#6423</a> docs: link superseded tasks to their replacements in the overview</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6421">#6421</a> fix: keep an explicit empty task selection empty in get_tasks</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6417">#6417</a> fix: accept task names in BenchmarkResults.select_tasks</div><a href="https://github.com/embeddings-benchmark/mteb/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 25 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/ludwig-ai/ludwig"><picture><img src="./assets/icons/ludwig.svg" width="26" align="absmiddle" alt=""></picture> <strong>Ludwig</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,797</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ludwig-ai/ludwig/pull/4339">#4339</a> fix(preference): stabilize GRPO reward normalization and KL in low precision</summary><div><a href="https://github.com/ludwig-ai/ludwig/pull/4334">#4334</a> fix(preference): keep ignored logits out of response scores and gradients</div><a href="https://github.com/ludwig-ai/ludwig/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/huggingface/sentence-transformers"><picture><img src="./assets/icons/sentence.svg" width="26" align="absmiddle" alt=""></picture> <strong>Sentence Transformers</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;19,446</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/huggingface/sentence-transformers/pull/4776">#4776</a> [fix] Reject empty multi-vector distillation evaluation batches</summary><div><a href="https://github.com/huggingface/sentence-transformers/pull/4641">#4641</a> Avoid duplicate evaluator CSV columns for repeated similarity names</div><div><a href="https://github.com/huggingface/sentence-transformers/pull/4642">#4642</a> Reject empty sentence pairs before MSE evaluation</div><a href="https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/mlfoundations/open_clip"><picture><img src="./assets/icons/openclip.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenCLIP</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;14,348</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/mlfoundations/open_clip/pull/1363">#1363</a> Use the same WebDataset image and text keys for filtering and renaming</summary><div><a href="https://github.com/mlfoundations/open_clip/pull/1343">#1343</a> fix(eval): keep zero-shot weights finite when prompt embeddings cancel</div><a href="https://github.com/mlfoundations/open_clip/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/modelscope/FunASR"><picture><img src="./assets/icons/funasr.svg" width="26" align="absmiddle" alt=""></picture> <strong>FunASR</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;21,518</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/modelscope/FunASR/pull/4498">#4498</a> fix(train): average the latest saved steps when ranking is unavailable</summary><div><a href="https://github.com/modelscope/FunASR/pull/4488">#4488</a> fix(metrics): reject conflicting labels for the same speaker verification trial</div><div><a href="https://github.com/modelscope/FunASR/pull/4473">#4473</a> fix(metrics): count the first utterance in WER when one input has a UTF-8 BOM</div><div><a href="https://github.com/modelscope/FunASR/pull/4435">#4435</a> fix(metrics): reject non-finite speaker scores before computing minDCF</div><a href="https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/ultralytics/ultralytics"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>Ultralytics</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,646</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ultralytics/ultralytics/pull/28079">#28079</a> Fix plotting and saving predictions on rotated NumPy images</summary><div><a href="https://github.com/ultralytics/ultralytics/pull/28061">#28061</a> Fix wrong detections when filtering NumPy results with a PyTorch mask</div><a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/openclaw/openclaw"><picture><img src="./assets/icons/openclaw.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenClaw</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,081</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/openclaw/openclaw/pull/227180">#227180</a> fix: cancel pending child placement when the parent session stops</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/stablyai/orca"><picture><img src="./assets/icons/orca.svg" width="26" align="absmiddle" alt=""></picture> <strong>Orca</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;224,722</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/stablyai/orca/pull/72894">#72894</a> fix(jira): resolve moved issues from their old keys and links</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/wenet-e2e/wenet"><picture><img src="./assets/icons/funasr.svg" width="26" align="absmiddle" alt=""></picture> <strong>WeNet</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;5,266</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/wenet-e2e/wenet/pull/2959">#2959</a> [bin] Skip missing and non-finite losses when averaging validation checkpoints</summary><div><a href="https://github.com/wenet-e2e/wenet/pull/2956">#2956</a> [tools] Keep Unicode tags intact in WER and CER character mode</div><div><a href="https://github.com/wenet-e2e/wenet/pull/2947">#2947</a> [runtime/gpu] Score hotword predictions with no matches and continue to the next file</div><div><a href="https://github.com/wenet-e2e/wenet/pull/2918">#2918</a> [tools] Keep utterance IDs readable in verbose WER and CER alignments</div><a href="https://github.com/wenet-e2e/wenet/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/infiniflow/ragflow"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAGFlow</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;96,979</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/infiniflow/ragflow/pull/24483">#24483</a> docs(api): describe the pending chunk returned by add requests</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/ultralytics/yolov5"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>YOLOv5</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;58,400</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/ultralytics/yolov5/pull/13967">#13967</a> Handle background-only validation with no detections</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/stas00/ml-engineering"><picture><img src="./assets/icons/sentence.svg" width="26" align="absmiddle" alt=""></picture> <strong>ML Engineering</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;19,915</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/stas00/ml-engineering/pull/164">#164</a> Treat tmpfs dataset caches as local to each node</summary><div><a href="https://github.com/stas00/ml-engineering/pull/163">#163</a> Shrink each selected checkpoint once in the requested directory</div><div><a href="https://github.com/stas00/ml-engineering/pull/162">#162</a> Show when gradient accumulation saves communication in PyTorch DDP</div><a href="https://github.com/stas00/ml-engineering/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
+  </tr>
+  </tbody>
+</table>
+
+<details>
+<summary><strong>44 more projects</strong></summary>
+
+<table>
+  <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
+  <tbody>
+  <tr>
+    <td valign="middle"><a href="https://github.com/rany2/edge-tts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>edge-tts</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,029</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/rany2/edge-tts/pull/573">#573</a> fix: read --file only once when detecting the text encoding</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/QuentinFuxa/WhisperLiveKit"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>WhisperLiveKit</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,506</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/QuentinFuxa/WhisperLiveKit/pull/560">#560</a> Treat straight single quotes as punctuation outside words in WER</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/sktime/sktime"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sktime</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;10,176</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/sktime/sktime/pull/12329">#12329</a> [DOC] Show how to compute distances between unequal-length time series</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/python-visualization/folium"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>folium</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,426</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/python-visualization/folium/pull/2506">#2506</a> Handle null properties when styling TopoJson layers</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/vladmandic/sdnext"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sdnext</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,422</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/vladmandic/sdnext/pull/5372">#5372</a> fix(cli): honor the requested frame rate and end trim in video extraction</summary><div><a href="https://github.com/vladmandic/sdnext/pull/5370">#5370</a> fix(cli): keep the last image inside a fixed-size grid with borders</div><div><a href="https://github.com/vladmandic/sdnext/pull/5371">#5371</a> test(cli): include the response body in the sdapi info fixture</div><a href="https://github.com/vladmandic/sdnext/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/datajuicer/data-juicer"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>data-juicer</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,368</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/datajuicer/data-juicer/pull/1702">#1702</a> fix(mapper): preserve text after LaTeX line breaks before appendix names</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/modelscope/FunClip"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>FunClip</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;6,748</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/modelscope/FunClip/pull/325">#325</a> Keep 1.25 and 125 distinct when selecting transcript clips</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/pylint-dev/pylint"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>pylint</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;5,761</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/pylint-dev/pylint/pull/12275">#12275</a> Isolate the Windows initializer test from package precedence checks</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/obss/sahi"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sahi</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;5,671</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/obss/sahi/pull/1678">#1678</a> fix(annotation): 🐛 prevent overflow when converting COCO boxes to corner coordinates</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/RUCAIBox/RecBole"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>RecBole</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,651</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/RUCAIBox/RecBole/pull/2249">#2249</a> Fix KGAT initialization by normalizing the existing COO graph</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>lmms-eval</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,545</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2114">#2114</a> docs: align the AIR-Bench and SEED-Bench examples with bundled tasks</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/open-compass/VLMEvalKit"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>VLMEvalKit</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,528</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/open-compass/VLMEvalKit/pull/2025">#2025</a> [Fix] Keep MMLongBench DocumentQA judge scores on the binary scale</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/microsoft/FLAML"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>FLAML</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,446</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/microsoft/FLAML/pull/1785">#1785</a> Fix the NLTK tokenizer download for summarization</summary><div><a href="https://github.com/microsoft/FLAML/pull/1752">#1752</a> test: run panel forecasting without downloading Stallion data</div><div><a href="https://github.com/microsoft/FLAML/pull/1751">#1751</a> test: run multivariate energy forecasting tests without downloading a CSV</div><a href="https://github.com/microsoft/FLAML/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/modelscope/evalscope"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>evalscope</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,882</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/modelscope/evalscope/pull/2538">#2538</a> fix(perf): preserve complete embedding requests from line_by_line</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/miso-belica/sumy"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sumy</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,701</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/miso-belica/sumy/pull/321">#321</a> Handle sentence iterators in f_score</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/RUC-NLPIR/FlashRAG"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>FlashRAG</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,636</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/RUC-NLPIR/FlashRAG/pull/309">#309</a> fix(dataset): sample Parquet rows before decoding images</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/opengeos/geoai"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>geoai</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,576</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/opengeos/geoai/pull/1198">#1198</a> fix(metrics): accept bfloat16 probability maps in segmentation reports</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/chaofengc/IQA-PyTorch"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>IQA-PyTorch</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,470</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/chaofengc/IQA-PyTorch/pull/344">#344</a> fix(benchmark): keep valid score and MOS pairs when a batch contains NaN</summary><div><a href="https://github.com/chaofengc/IQA-PyTorch/pull/343">#343</a> fix(bapps): register the 2AFC metric and score ties consistently</div><a href="https://github.com/chaofengc/IQA-PyTorch/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/ekzhu/datasketch"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>datasketch</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,007</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/ekzhu/datasketch/pull/507">#507</a> Restore HNSW graph state if a distance call fails during hard removal</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/lumeland/lume"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>lume</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,323</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/lumeland/lume/pull/893">#893</a> Fix virtual Typst source paths on Windows</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/mozilla-ai/any-llm"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>any-llm</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,295</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/mozilla-ai/any-llm/pull/1861">#1861</a> fix(mistral): preserve supported reasoning effort for Large 4</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/Paca-AI/paca"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>paca</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,250</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Paca-AI/paca/pull/1184">#1184</a> docs: match bundled RustFS upload URLs to the public web origin</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/WenjieDu/PyPOTS"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>PyPOTS</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,109</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/WenjieDu/PyPOTS/pull/1066">#1066</a> test(grud): cover singleton axes in HDF5 samples</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/Aratako/Irodori-TTS"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Irodori-TTS</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,104</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Aratako/Irodori-TTS/pull/92">#92</a> Prevent PCM clipping when generated WAV samples exceed full scale</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/johannfaouzi/pyts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>pyts</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,885</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/johannfaouzi/pyts/pull/250">#250</a> Preserve entropy bin splits when the midpoint rounds up or overflows</summary><div><a href="https://github.com/johannfaouzi/pyts/pull/241">#241</a> Validate and rescale MultivariateClassifier voting weights</div><a href="https://github.com/johannfaouzi/pyts/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/snap-stanford/memorilla"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>memorilla</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,750</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/snap-stanford/memorilla/pull/41">#41</a> Count clipped token overlap in one pass per string for token F1</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/BrianPugh/cyclopts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>cyclopts</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,323</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/BrianPugh/cyclopts/pull/1268">#1268</a> fix(help): render unnamed Flag defaults without transforming None</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/diodiogod/TTS-Audio-Suite"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>TTS-Audio-Suite</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,323</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/diodiogod/TTS-Audio-Suite/pull/410">#410</a> Remove repeated words at aligned Qwen3 ASR chunk boundaries</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/Tencent/WePocketModel"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>WePocketModel</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,311</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Tencent/WePocketModel/pull/50">#50</a> Preserve Unicode line separators in fine-tuning JSONL records</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/inclusionAI/AntOmniEvo"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>AntOmniEvo</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,235</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/inclusionAI/AntOmniEvo/pull/69">#69</a> fix(evaluator): honor unqualified AppWorld latency metrics</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/mozilla-ai/otari"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>otari</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,159</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/mozilla-ai/otari/pull/4290">#4290</a> fix(files): forward images to Mistral 5 Flash and Nano</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/PyCQA/flake8-bugbear"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>flake8-bugbear</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,125</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/PyCQA/flake8-bugbear/pull/815">#815</a> B041: recognize complex literals in dictionary keys and values</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/agi-brain/xuance"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>xuance</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,121</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/agi-brain/xuance/pull/227">#227</a> Fix the sampling range and normalized importance weights in PerOffPolicyBuffer</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/harehare/mq"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>mq</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,104</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/harehare/mq/pull/3346">#3346</a> 📝 docs(help): add executable Markdown node examples</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/alex-petrenko/sample-factory"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sample-factory</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,036</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/alex-petrenko/sample-factory/pull/363">#363</a> Keep masked actions out of Gumbel-max sampling</summary><div><a href="https://github.com/alex-petrenko/sample-factory/pull/360">#360</a> Pool the last available frames when MaxAndSkipEnv stops early</div><a href="https://github.com/alex-petrenko/sample-factory/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/huggingface/Repo2RLEnv"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Repo2RLEnv</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;918</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/huggingface/Repo2RLEnv/pull/433">#433</a> log_parsers: keep spaces in pytest subtest paths</summary><div><a href="https://github.com/huggingface/Repo2RLEnv/pull/396">#396</a> pr_runtime: target Go packages before test binary arguments</div><a href="https://github.com/huggingface/Repo2RLEnv/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/MigoXLab/dingo"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>dingo</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;773</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/MigoXLab/dingo/pull/597">#597</a> fix(retrieval): average MTEB scores across subsets and splits</summary><div><a href="https://github.com/MigoXLab/dingo/pull/584">#584</a> fix(retrieval): keep non-Latin letters in title matching</div><a href="https://github.com/MigoXLab/dingo/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/Farama-Foundation/MPE2"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>MPE2</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;708</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Farama-Foundation/MPE2/pull/111">#111</a> Avoid NaN velocities when colliding entities share a position</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/DataScienceUIBK/Rankify"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Rankify</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;684</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/DataScienceUIBK/Rankify/pull/198">#198</a> Keep all answer aliases when computing BERTScore</summary><div><a href="https://github.com/DataScienceUIBK/Rankify/pull/178">#178</a> fix(metrics): use the closest reference length for BLEU brevity penalties</div><a href="https://github.com/DataScienceUIBK/Rankify/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/inisis/OnnxSlim"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>OnnxSlim</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;528</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/inisis/OnnxSlim/pull/456">#456</a> Keep Dropout when training is possible or the mask is used</summary><div><a href="https://github.com/inisis/OnnxSlim/pull/441">#441</a> Keep MatMul weights lazy when the bias prevents Gemm fusion</div><div><a href="https://github.com/inisis/OnnxSlim/pull/440">#440</a> Preserve scalar rank in generated ONNX Runtime inputs</div><a href="https://github.com/inisis/OnnxSlim/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/linuxscout/pyarabic"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>pyarabic</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;506</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/linuxscout/pyarabic/pull/121">#121</a> Keep decomposed Arabic letters together in both tokenizers</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/davidjurgens/potato"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>potato</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;463</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/davidjurgens/potato/pull/217">#217</a> fix(trace-converter): keep explicit empty OpenInference retrievals</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/mikamikasuki/forest"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>forest</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;330</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/mikamikasuki/forest/pull/760">#760</a> Keep edited run configurations from relabeling previous measurements</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/Motphys/MotrixLab"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>MotrixLab</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;184</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Motphys/MotrixLab/pull/308">#308</a> test(fastsac): check replay coverage and transition alignment across updates (#143)</td>
+  </tr>
+  </tbody>
+</table>
+
+</details>
 <!-- contributions:end -->
+
+## <picture><img src="./assets/icons/case.svg" width="32" align="absmiddle" alt=""></picture> Tech stack
+
+<p align="center">
+  <picture><source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg"><img src="./assets/stack.svg" width="100%" alt="Python, PyTorch, Hugging Face Hub, NumPy, pytest, Docker, Git and Linux"></picture>
+</p>
+
+<details>
+<summary>Research interests and tools</summary>
+
+| Area | Focus |
+| :--- | :--- |
+| Post-training | Preference optimization, GRPO, reward normalization |
+| Evaluation | Embedding retrieval, multimodal benchmarks, speech recognition |
+| Tools | Python, PyTorch, NumPy, Hugging Face Hub, pytest, Git, Docker, Linux |
+
+</details>
+
+<p align="center">
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AHonorllq+-user%3AHonorllq+sort%3Aupdated-desc&amp;type=pullrequests"><img src="./assets/activity.svg" width="100%" alt="Public PR merges by day over the 28 days ending at the latest merge, UTC+8"></a>
+</p>

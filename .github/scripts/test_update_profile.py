@@ -1,10 +1,24 @@
 import json
+import re
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from update_profile import END, START, merged_prs, table, update
+from update_profile import (
+    END,
+    START,
+    activity,
+    group_projects,
+    merged_prs,
+    table,
+    update,
+)
+
+
+def render(items):
+    return table(group_projects(items))
 
 
 def page(total, *ids, more=False):
@@ -30,8 +44,21 @@ def contribution(number, name="org/tool", visibility="PUBLIC", merged="2026-12-0
 
 
 class ProfilePublicationTest(unittest.TestCase):
+    def test_profile_has_all_local_assets_and_canonical_jump_target(self):
+        root = Path(__file__).resolve().parents[2]
+        content = (root / "README.md").read_text(encoding="utf-8")
+        self.assertIn('name="merge-log"', content)
+        self.assertIn('href="#user-content-merge-log"', content)
+        files = set(re.findall(r'(?:src|srcset)="(\./assets/[^"]+)"', content))
+        self.assertIn("./assets/sky-mobile.svg", files)
+        self.assertIn("./assets/activity.svg", files)
+        for filename in files:
+            with self.subTest(filename=filename):
+                image = ET.parse(root / filename)
+                self.assertEqual(image.getroot().tag, "{http://www.w3.org/2000/svg}svg")
+
     def test_only_public_external_merges_reach_the_profile(self):
-        content = table(
+        content = render(
             [
                 contribution(1),
                 contribution(2, "org/private", "PRIVATE"),
@@ -40,10 +67,12 @@ class ProfilePublicationTest(unittest.TestCase):
                 contribution(5, merged=None),
             ]
         )
-        rows = content[content.index("| Project |") :]
-        self.assertEqual(len(rows.splitlines()), 3)
+        rows = content.split("<tbody>")[1].split("</tbody>")[0]
+        self.assertEqual(rows.count("<tr>"), 1)
         self.assertEqual(rows.count("/pull/"), 1)
-        self.assertIn('[#1](https://github.com/org/tool/pull/1 "Fix issue 1")', content)
+        self.assertIn(
+            'href="https://github.com/org/tool/pull/1">#1</a> Fix issue 1', rows
+        )
         self.assertIn("**1 merged PR** across **1 project**", content)
         for number in range(2, 6):
             self.assertNotIn(f"Fix issue {number}", content)
@@ -52,7 +81,7 @@ class ProfilePublicationTest(unittest.TestCase):
     def test_summary_uses_latest_public_merge_even_in_smaller_project(self):
         latest = contribution(7, "embeddings-benchmark/mteb", merged="2026-12-05")
         latest["title"] = "Fix [a](bad)\n& <test> `cache`"
-        content = table(
+        content = render(
             [
                 latest,
                 contribution(42),
@@ -62,7 +91,7 @@ class ProfilePublicationTest(unittest.TestCase):
                 latest,
             ]
         )
-        summary = content.split("| Project |")[0]
+        summary = content.split("<table>")[0]
         self.assertIn("**3 merged PRs** across **2 projects**", summary)
         self.assertIn(
             r"[MTEB #7 · Fix \[a\](bad) &amp; &lt;test&gt; \`cache\`]"
@@ -77,30 +106,60 @@ class ProfilePublicationTest(unittest.TestCase):
             ("2026-12-31T16:00:00Z", "2027-01-01"),
         ]:
             with self.subTest(timestamp=timestamp):
-                content = table([contribution(4290, merged=timestamp)])
+                content = render([contribution(4290, merged=timestamp)])
                 self.assertIn(f"Latest merge · {expected} (UTC+8) ·", content)
 
     def test_no_latest_merge_without_eligible_results(self):
-        self.assertEqual(table([contribution(1, visibility="PRIVATE")]), table([]))
-        self.assertNotIn("Latest", table([]))
+        self.assertEqual(render([contribution(1, visibility="PRIVATE")]), render([]))
+        self.assertNotIn("Latest", render([]))
 
     def test_pr_title_cannot_split_the_table_or_end_the_link(self):
         pr = contribution(42)
         pr["title"] = 'Fix "A | B" & <C>\n[link](url) \\'
-        row = table([pr]).splitlines()[-1]
-        self.assertEqual(row.count("|"), 5)
-        self.assertIn(
-            "[#42](https://github.com/org/tool/pull/42 "
-            '"Fix &quot;A &#124; B&quot; &amp; &lt;C&gt; [link](url) &#92;")',
-            row,
-        )
+        row = render([pr]).split("<tbody>")[1]
+        self.assertEqual(row.count("<td "), 3)
+        self.assertNotIn("<C>", row)
+        self.assertIn("Fix &quot;A | B&quot; &amp; &lt;C&gt; [link](url)", row)
+        self.assertEqual(row.count('href="https://github.com/org/tool/pull/42"'), 1)
+
+    def test_archive_and_project_details_preserve_every_pull_request(self):
+        many = [contribution(n, f"org/project{n}") for n in range(15)]
+        content = render(many + [contribution(22, "org/project0")])
+        self.assertEqual(content.count("<tbody>"), 2)
+        self.assertEqual(content.count("<details>"), 2)
+        self.assertIn("3 more projects", content)
+        self.assertIn("<strong>2 PRs</strong>", content)
+        for pr in many:
+            url = f"{pr['repository']['nameWithOwner']}/pull/{pr['number']}"
+            self.assertEqual(content.split("<tbody>", 1)[1].count(url + '"'), 1)
+
+    def test_activity_counts_only_visible_unique_prs_and_bounds_the_window(self):
+        pr = contribution(1, merged="2026-12-31T17:00:00Z")
+        items = [
+            pr,
+            pr,
+            contribution(2, merged="2026-12-31T16:00:00Z"),
+            contribution(3, merged="2026-12-04"),
+            contribution(4, merged="2026-12-05"),
+            contribution(5, visibility="PRIVATE", merged="2027-01-03"),
+            contribution(6, "Honorllq/own", merged="2027-01-04"),
+        ]
+        graphic = activity(group_projects(items))
+        ET.fromstring(graphic)
+        self.assertIn("3 merges", graphic)
+        self.assertIn("2027-01-01 · 2", graphic)
+        self.assertIn("2026-12-05 · 1", graphic)
+        self.assertNotIn("2026-12-04", graphic)
+        self.assertNotIn("2027-01-03", graphic)
+        self.assertEqual(graphic, activity(group_projects(items[::-1])))
+        ET.fromstring(activity({}))
 
     def test_refresh_keeps_surrounding_text_and_orders_unique_merges(self):
         older = contribution(10)
-        content = table([older, contribution(2, merged="2026-12-02"), older])
-        self.assertIn("[2](https://github.com/org/tool/pulls?", content)
-        self.assertLess(content.index("[#2]"), content.index("[#10]"))
-        self.assertEqual(content.count("[#10]"), 1)
+        content = render([older, contribution(2, merged="2026-12-02"), older])
+        self.assertIn('href="https://github.com/org/tool/pulls?', content)
+        self.assertLess(content.index(">#2</a>"), content.index(">#10</a>"))
+        self.assertEqual(content.count(">#10</a>"), 1)
         with TemporaryDirectory() as directory:
             path = Path(directory) / "README.md"
             path.write_text(f"Intro\n{START}\nold\n{END}\nBio\n", encoding="utf-8")

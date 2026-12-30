@@ -20,17 +20,17 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Test contribution filtering and README updates
         run: python3 -m unittest discover -s .github/scripts -p "test_*.py"
-      - name: Fetch merged pull requests and render the table
+      - name: Fetch merged pull requests and render the profile
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/scripts/update_profile.py
       - name: Publish changed contributions
         run: |
-          if git diff --quiet -- README.md; then
-            echo "The contribution table is already current."
+          if git diff --quiet -- README.md assets/activity.svg; then
+            echo "The contribution profile is already current."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Update open source contributions" -- README.md
+          git commit -m "Update open source contributions" -- README.md assets/activity.svg
           git push origin HEAD:main
