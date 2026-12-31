@@ -22,9 +22,9 @@
 ## <picture><img src="./assets/icons/crystal.svg" width="28" align="absmiddle" alt=""></picture> Open source
 
 <!-- contributions:start -->
-**116 merged PRs** across **62 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
+**118 merged PRs** across **63 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
 
-Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): expire individual failures in the circuit breaker window](https://github.com/HKUDS/RAG-Anything/pull/648)
+Latest merge · 2026-12-31 (UTC+8) · [DataFlow #649 · fix(reasoning): average the middle two token lengths for even datasets](https://github.com/OpenDCAI/DataFlow/pull/649)
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
@@ -51,37 +51,37 @@ Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): exp
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/modelscope/FunASR"><picture><img src="./assets/icons/funasr.svg" width="26" align="absmiddle" alt=""></picture> <strong>FunASR</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;21,523</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;21,532</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/modelscope/FunASR/pull/4498">#4498</a> fix(train): average the latest saved steps when ranking is unavailable</summary><div><a href="https://github.com/modelscope/FunASR/pull/4488">#4488</a> fix(metrics): reject conflicting labels for the same speaker verification trial</div><div><a href="https://github.com/modelscope/FunASR/pull/4473">#4473</a> fix(metrics): count the first utterance in WER when one input has a UTF-8 BOM</div><div><a href="https://github.com/modelscope/FunASR/pull/4435">#4435</a> fix(metrics): reject non-finite speaker scores before computing minDCF</div><a href="https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ultralytics/ultralytics"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>Ultralytics</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,651</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,655</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ultralytics/ultralytics/pull/28079">#28079</a> Fix plotting and saving predictions on rotated NumPy images</summary><div><a href="https://github.com/ultralytics/ultralytics/pull/28061">#28061</a> Fix wrong detections when filtering NumPy results with a PyTorch mask</div><a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/openclaw/openclaw"><picture><img src="./assets/icons/openclaw.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenClaw</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,148</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,166</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/openclaw/openclaw/pull/227180">#227180</a> fix: cancel pending child placement when the parent session stops</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/stablyai/orca"><picture><img src="./assets/icons/orca.svg" width="26" align="absmiddle" alt=""></picture> <strong>Orca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;226,071</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,015</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/stablyai/orca/pull/72894">#72894</a> fix(jira): resolve moved issues from their old keys and links</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/wenet-e2e/wenet"><picture><img src="./assets/icons/funasr.svg" width="26" align="absmiddle" alt=""></picture> <strong>WeNet</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;5,266</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;5,268</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/wenet-e2e/wenet/pull/2959">#2959</a> [bin] Skip missing and non-finite losses when averaging validation checkpoints</summary><div><a href="https://github.com/wenet-e2e/wenet/pull/2956">#2956</a> [tools] Keep Unicode tags intact in WER and CER character mode</div><div><a href="https://github.com/wenet-e2e/wenet/pull/2947">#2947</a> [runtime/gpu] Score hotword predictions with no matches and continue to the next file</div><div><a href="https://github.com/wenet-e2e/wenet/pull/2918">#2918</a> [tools] Keep utterance IDs readable in verbose WER and CER alignments</div><a href="https://github.com/wenet-e2e/wenet/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/infiniflow/ragflow"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAGFlow</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,233</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,381</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/infiniflow/ragflow/pull/24483">#24483</a> docs(api): describe the pending chunk returned by add requests</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ultralytics/yolov5"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>YOLOv5</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;58,397</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;58,395</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ultralytics/yolov5/pull/13968">#13968</a> Handle single-channel NumPy images in AutoShape</summary><div><a href="https://github.com/ultralytics/yolov5/pull/13967">#13967</a> Handle background-only validation with no detections</div><a href="https://github.com/ultralytics/yolov5/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -93,14 +93,14 @@ Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): exp
 </table>
 
 <details>
-<summary><strong>50 more projects</strong></summary>
+<summary><strong>51 more projects</strong></summary>
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
   <tbody>
   <tr>
     <td valign="middle"><a href="https://github.com/nicolargo/glances"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>glances</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;34,173</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;34,177</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/nicolargo/glances/pull/4060">#4060</a> fix(llm_reporter): read overall health from the status line</td>
   </tr>
   <tr>
@@ -110,23 +110,28 @@ Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): exp
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/chidiwilliams/buzz"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>buzz</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,742</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,746</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/chidiwilliams/buzz/pull/1810">#1810</a> Keep video playback available when ffprobe reports an invalid duration</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/rany2/edge-tts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>edge-tts</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,031</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,041</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/rany2/edge-tts/pull/573">#573</a> fix: read --file only once when detecting the text encoding</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/QuentinFuxa/WhisperLiveKit"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>WhisperLiveKit</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,509</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,511</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/QuentinFuxa/WhisperLiveKit/pull/569">#569</a> Let wlk bench validate translation flags against --config</summary><div><a href="https://github.com/QuentinFuxa/WhisperLiveKit/pull/560">#560</a> Treat straight single quotes as punctuation outside words in WER</div><a href="https://github.com/QuentinFuxa/WhisperLiveKit/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/sktime/sktime"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sktime</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;10,178</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/sktime/sktime/pull/12329">#12329</a> [DOC] Show how to compute distances between unequal-length time series</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/OpenDCAI/DataFlow"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>DataFlow</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;8,687</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/OpenDCAI/DataFlow/pull/649">#649</a> fix(reasoning): average the middle two token lengths for even datasets</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/python-visualization/folium"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>folium</strong></a></td>
@@ -140,7 +145,7 @@ Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): exp
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/datajuicer/data-juicer"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>data-juicer</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,372</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,374</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/datajuicer/data-juicer/pull/1702">#1702</a> fix(mapper): preserve text after LaTeX line breaks before appendix names</td>
   </tr>
   <tr>
@@ -166,7 +171,7 @@ Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): exp
   <tr>
     <td valign="middle"><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>lmms-eval</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,543</td>
-    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2114">#2114</a> docs: align the AIR-Bench and SEED-Bench examples with bundled tasks</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2127">#2127</a> docs: explain how to reproduce a sample window and control the few-shot seed</summary><div><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2114">#2114</a> docs: align the AIR-Bench and SEED-Bench examples with bundled tasks</div><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/open-compass/VLMEvalKit"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>VLMEvalKit</strong></a></td>
@@ -180,7 +185,7 @@ Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): exp
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/modelscope/evalscope"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>evalscope</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,885</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,887</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/modelscope/evalscope/pull/2538">#2538</a> fix(perf): preserve complete embedding requests from line_by_line</td>
   </tr>
   <tr>
@@ -195,12 +200,12 @@ Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): exp
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/opengeos/geoai"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>geoai</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,575</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,576</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/opengeos/geoai/pull/1198">#1198</a> fix(metrics): accept bfloat16 probability maps in segmentation reports</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/chaofengc/IQA-PyTorch"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>IQA-PyTorch</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,470</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,471</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/chaofengc/IQA-PyTorch/pull/344">#344</a> fix(benchmark): keep valid score and MOS pairs when a batch contains NaN</summary><div><a href="https://github.com/chaofengc/IQA-PyTorch/pull/343">#343</a> fix(bapps): register the 2AFC metric and score ties consistently</div><a href="https://github.com/chaofengc/IQA-PyTorch/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -210,7 +215,7 @@ Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): exp
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/lumeland/lume"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>lume</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,323</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,324</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/lumeland/lume/pull/893">#893</a> Fix virtual Typst source paths on Windows</td>
   </tr>
   <tr>
@@ -225,7 +230,7 @@ Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): exp
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/Aratako/Irodori-TTS"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Irodori-TTS</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,117</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,125</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Aratako/Irodori-TTS/pull/92">#92</a> Prevent PCM clipping when generated WAV samples exceed full scale</td>
   </tr>
   <tr>
@@ -270,7 +275,7 @@ Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): exp
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/mozilla-ai/otari"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>otari</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,160</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,161</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/mozilla-ai/otari/pull/4290">#4290</a> fix(files): forward images to Mistral 5 Flash and Nano</td>
   </tr>
   <tr>
