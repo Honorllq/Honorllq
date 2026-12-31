@@ -22,9 +22,9 @@
 ## <picture><img src="./assets/icons/crystal.svg" width="28" align="absmiddle" alt=""></picture> Open source
 
 <!-- contributions:start -->
-**123 merged PRs** across **65 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
+**125 merged PRs** across **65 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
 
-Latest merge · 2026-12-31 (UTC+8) · [YOLOv5 #13970 · Keep model class IDs when classification validation splits omit folders](https://github.com/ultralytics/yolov5/pull/13970)
+Latest merge · 2026-12-31 (UTC+8) · [Ludwig #4350 · fix(trainers): reject non-finite GRPO rewards before updating the policy](https://github.com/ludwig-ai/ludwig/pull/4350)
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
@@ -37,7 +37,7 @@ Latest merge · 2026-12-31 (UTC+8) · [YOLOv5 #13970 · Keep model class IDs whe
   <tr>
     <td valign="middle"><a href="https://github.com/ludwig-ai/ludwig"><picture><img src="./assets/icons/ludwig.svg" width="26" align="absmiddle" alt=""></picture> <strong>Ludwig</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,798</td>
-    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/ludwig-ai/ludwig/pull/4341">#4341</a> fix(preference): avoid NaN gradients on clipped GRPO importance ratios</summary><div><a href="https://github.com/ludwig-ai/ludwig/pull/4339">#4339</a> fix(preference): stabilize GRPO reward normalization and KL in low precision</div><div><a href="https://github.com/ludwig-ai/ludwig/pull/4334">#4334</a> fix(preference): keep ignored logits out of response scores and gradients</div><a href="https://github.com/ludwig-ai/ludwig/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/ludwig-ai/ludwig/pull/4350">#4350</a> fix(trainers): reject non-finite GRPO rewards before updating the policy</summary><div><a href="https://github.com/ludwig-ai/ludwig/pull/4341">#4341</a> fix(preference): avoid NaN gradients on clipped GRPO importance ratios</div><div><a href="https://github.com/ludwig-ai/ludwig/pull/4339">#4339</a> fix(preference): stabilize GRPO reward normalization and KL in low precision</div><div><a href="https://github.com/ludwig-ai/ludwig/pull/4334">#4334</a> fix(preference): keep ignored logits out of response scores and gradients</div><a href="https://github.com/ludwig-ai/ludwig/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/huggingface/sentence-transformers"><picture><img src="./assets/icons/sentence.svg" width="26" align="absmiddle" alt=""></picture> <strong>Sentence Transformers</strong></a></td>
@@ -56,17 +56,17 @@ Latest merge · 2026-12-31 (UTC+8) · [YOLOv5 #13970 · Keep model class IDs whe
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ultralytics/ultralytics"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>Ultralytics</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,660</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,661</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ultralytics/ultralytics/pull/28079">#28079</a> Fix plotting and saving predictions on rotated NumPy images</summary><div><a href="https://github.com/ultralytics/ultralytics/pull/28061">#28061</a> Fix wrong detections when filtering NumPy results with a PyTorch mask</div><a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/openclaw/openclaw"><picture><img src="./assets/icons/openclaw.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenClaw</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,187</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,191</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/openclaw/openclaw/pull/227180">#227180</a> fix: cancel pending child placement when the parent session stops</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/stablyai/orca"><picture><img src="./assets/icons/orca.svg" width="26" align="absmiddle" alt=""></picture> <strong>Orca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,625</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,734</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/stablyai/orca/pull/72894">#72894</a> fix(jira): resolve moved issues from their old keys and links</td>
   </tr>
   <tr>
@@ -76,12 +76,12 @@ Latest merge · 2026-12-31 (UTC+8) · [YOLOv5 #13970 · Keep model class IDs whe
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/infiniflow/ragflow"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAGFlow</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,436</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,437</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/infiniflow/ragflow/pull/24483">#24483</a> docs(api): describe the pending chunk returned by add requests</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ultralytics/yolov5"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>YOLOv5</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;58,398</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;58,399</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/ultralytics/yolov5/pull/13970">#13970</a> Keep model class IDs when classification validation splits omit folders</summary><div><a href="https://github.com/ultralytics/yolov5/pull/13971">#13971</a> Fix classification preview crashes with two images</div><div><a href="https://github.com/ultralytics/yolov5/pull/13968">#13968</a> Handle single-channel NumPy images in AutoShape</div><div><a href="https://github.com/ultralytics/yolov5/pull/13967">#13967</a> Handle background-only validation with no detections</div><a href="https://github.com/ultralytics/yolov5/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -100,7 +100,7 @@ Latest merge · 2026-12-31 (UTC+8) · [YOLOv5 #13970 · Keep model class IDs whe
   <tbody>
   <tr>
     <td valign="middle"><a href="https://github.com/Shubhamsaboo/awesome-llm-apps"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>awesome-llm-apps</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,150</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,152</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1750">#1750</a> fix(release-radar): honor npm GitHub shorthand when choosing the release feed</td>
   </tr>
   <tr>
@@ -110,7 +110,7 @@ Latest merge · 2026-12-31 (UTC+8) · [YOLOv5 #13970 · Keep model class IDs whe
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/harvard-edge/cs249r_book"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>cs249r_book</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;30,853</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;30,854</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/harvard-edge/cs249r_book/pull/2261">#2261</a> mlsysim: validate both response counts before computing target shares</td>
   </tr>
   <tr>
@@ -120,7 +120,7 @@ Latest merge · 2026-12-31 (UTC+8) · [YOLOv5 #13970 · Keep model class IDs whe
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/chidiwilliams/buzz"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>buzz</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,750</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,751</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/chidiwilliams/buzz/pull/1810">#1810</a> Keep video playback available when ffprobe reports an invalid duration</td>
   </tr>
   <tr>
@@ -235,12 +235,12 @@ Latest merge · 2026-12-31 (UTC+8) · [YOLOv5 #13970 · Keep model class IDs whe
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/Paca-AI/paca"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>paca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,255</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,256</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Paca-AI/paca/pull/1184">#1184</a> docs: match bundled RustFS upload URLs to the public web origin</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/Aratako/Irodori-TTS"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Irodori-TTS</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,129</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,131</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Aratako/Irodori-TTS/pull/92">#92</a> Prevent PCM clipping when generated WAV samples exceed full scale</td>
   </tr>
   <tr>
@@ -291,7 +291,7 @@ Latest merge · 2026-12-31 (UTC+8) · [YOLOv5 #13970 · Keep model class IDs whe
   <tr>
     <td valign="middle"><a href="https://github.com/PyCQA/flake8-bugbear"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>flake8-bugbear</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,125</td>
-    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/PyCQA/flake8-bugbear/pull/815">#815</a> B041: recognize complex literals in dictionary keys and values</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/PyCQA/flake8-bugbear/pull/870">#870</a> B909: detect OrderedDict.move_to_end during iteration</summary><div><a href="https://github.com/PyCQA/flake8-bugbear/pull/815">#815</a> B041: recognize complex literals in dictionary keys and values</div><a href="https://github.com/PyCQA/flake8-bugbear/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/agi-brain/xuance"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>xuance</strong></a></td>
