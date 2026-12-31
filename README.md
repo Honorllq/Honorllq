@@ -22,26 +22,26 @@
 ## <picture><img src="./assets/icons/crystal.svg" width="28" align="absmiddle" alt=""></picture> Open source
 
 <!-- contributions:start -->
-**120 merged PRs** across **64 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
+**121 merged PRs** across **65 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
 
-Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-radar): honor npm GitHub shorthand when choosing the release feed](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1750)
+Latest merge · 2026-12-31 (UTC+8) · [cs249r_book #2261 · mlsysim: validate both response counts before computing target shares](https://github.com/harvard-edge/cs249r_book/pull/2261)
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
   <tbody>
   <tr>
     <td valign="middle"><a href="https://github.com/embeddings-benchmark/mteb"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>MTEB</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,569</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,571</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>25 PRs</strong> merged<br><a href="https://github.com/embeddings-benchmark/mteb/pull/6697">#6697</a> fix: keep scores from repeated task selections in select_tasks</summary><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6503">#6503</a> ci: serialize GitHub Pages deployments</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6504">#6504</a> ci: use the locked hf CLI for leaderboard updates</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6487">#6487</a> fix: resume missing subsets represented by NaN in cached results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6467">#6467</a> fix: avoid appending an unchanged model card results table twice</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6466">#6466</a> fix: require --model-name in create-model-results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6453">#6453</a> fix: exclude missing subset scores from Hub task exports</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6452">#6452</a> fix: check the dataset revision when resuming null subset scores</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6451">#6451</a> fix: check the Hub item type when syncing benchmark datasets</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6450">#6450</a> fix: preserve saved results when JSON serialization fails</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6449">#6449</a> fix: load plain results under cache roots named experiments</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6448">#6448</a> fix: reject mixed benchmark and task filters in either order</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6446">#6446</a> fix: escape task metadata in LaTeX exports without escaping citations</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6445">#6445</a> fix: avoid invalid division for empty label sets in hamming_score</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6444">#6444</a> docs: use mteb.evaluate in generated benchmark cards</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6443">#6443</a> fix: keep registered task order when listing benchmarks</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6442">#6442</a> fix: reject a bare revision string in BenchmarkResults.select_models</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6429">#6429</a> fix: keep the evaluated dataset revision in Hub exports</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6440">#6440</a> fix: preserve columns when exporting an empty task selection</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6433">#6433</a> fix: preserve historical MTEB versions when converting and merging results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6428">#6428</a> fix: reuse task iterators across model submissions</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6427">#6427</a> docs: show split overlap in the task overview</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6423">#6423</a> docs: link superseded tasks to their replacements in the overview</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6421">#6421</a> fix: keep an explicit empty task selection empty in get_tasks</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6417">#6417</a> fix: accept task names in BenchmarkResults.select_tasks</div><a href="https://github.com/embeddings-benchmark/mteb/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 25 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ludwig-ai/ludwig"><picture><img src="./assets/icons/ludwig.svg" width="26" align="absmiddle" alt=""></picture> <strong>Ludwig</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,797</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,798</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/ludwig-ai/ludwig/pull/4341">#4341</a> fix(preference): avoid NaN gradients on clipped GRPO importance ratios</summary><div><a href="https://github.com/ludwig-ai/ludwig/pull/4339">#4339</a> fix(preference): stabilize GRPO reward normalization and KL in low precision</div><div><a href="https://github.com/ludwig-ai/ludwig/pull/4334">#4334</a> fix(preference): keep ignored logits out of response scores and gradients</div><a href="https://github.com/ludwig-ai/ludwig/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/huggingface/sentence-transformers"><picture><img src="./assets/icons/sentence.svg" width="26" align="absmiddle" alt=""></picture> <strong>Sentence Transformers</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;19,447</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;19,449</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/huggingface/sentence-transformers/pull/4776">#4776</a> [fix] Reject empty multi-vector distillation evaluation batches</summary><div><a href="https://github.com/huggingface/sentence-transformers/pull/4641">#4641</a> Avoid duplicate evaluator CSV columns for repeated similarity names</div><div><a href="https://github.com/huggingface/sentence-transformers/pull/4642">#4642</a> Reject empty sentence pairs before MSE evaluation</div><a href="https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -51,22 +51,22 @@ Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-rad
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/modelscope/FunASR"><picture><img src="./assets/icons/funasr.svg" width="26" align="absmiddle" alt=""></picture> <strong>FunASR</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;21,533</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;21,535</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/modelscope/FunASR/pull/4498">#4498</a> fix(train): average the latest saved steps when ranking is unavailable</summary><div><a href="https://github.com/modelscope/FunASR/pull/4488">#4488</a> fix(metrics): reject conflicting labels for the same speaker verification trial</div><div><a href="https://github.com/modelscope/FunASR/pull/4473">#4473</a> fix(metrics): count the first utterance in WER when one input has a UTF-8 BOM</div><div><a href="https://github.com/modelscope/FunASR/pull/4435">#4435</a> fix(metrics): reject non-finite speaker scores before computing minDCF</div><a href="https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ultralytics/ultralytics"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>Ultralytics</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,655</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,658</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ultralytics/ultralytics/pull/28079">#28079</a> Fix plotting and saving predictions on rotated NumPy images</summary><div><a href="https://github.com/ultralytics/ultralytics/pull/28061">#28061</a> Fix wrong detections when filtering NumPy results with a PyTorch mask</div><a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/openclaw/openclaw"><picture><img src="./assets/icons/openclaw.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenClaw</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,176</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,185</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/openclaw/openclaw/pull/227180">#227180</a> fix: cancel pending child placement when the parent session stops</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/stablyai/orca"><picture><img src="./assets/icons/orca.svg" width="26" align="absmiddle" alt=""></picture> <strong>Orca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,221</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,454</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/stablyai/orca/pull/72894">#72894</a> fix(jira): resolve moved issues from their old keys and links</td>
   </tr>
   <tr>
@@ -76,12 +76,12 @@ Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-rad
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/infiniflow/ragflow"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAGFlow</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,397</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,431</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/infiniflow/ragflow/pull/24483">#24483</a> docs(api): describe the pending chunk returned by add requests</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ultralytics/yolov5"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>YOLOv5</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;58,395</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;58,397</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ultralytics/yolov5/pull/13968">#13968</a> Handle single-channel NumPy images in AutoShape</summary><div><a href="https://github.com/ultralytics/yolov5/pull/13967">#13967</a> Handle background-only validation with no detections</div><a href="https://github.com/ultralytics/yolov5/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -93,34 +93,39 @@ Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-rad
 </table>
 
 <details>
-<summary><strong>52 more projects</strong></summary>
+<summary><strong>53 more projects</strong></summary>
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
   <tbody>
   <tr>
     <td valign="middle"><a href="https://github.com/Shubhamsaboo/awesome-llm-apps"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>awesome-llm-apps</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,132</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,140</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1750">#1750</a> fix(release-radar): honor npm GitHub shorthand when choosing the release feed</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/nicolargo/glances"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>glances</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;34,177</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;34,179</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/nicolargo/glances/pull/4060">#4060</a> fix(llm_reporter): read overall health from the status line</td>
   </tr>
   <tr>
+    <td valign="middle"><a href="https://github.com/harvard-edge/cs249r_book"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>cs249r_book</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;30,851</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/harvard-edge/cs249r_book/pull/2261">#2261</a> mlsysim: validate both response counts before computing target shares</td>
+  </tr>
+  <tr>
     <td valign="middle"><a href="https://github.com/HKUDS/RAG-Anything"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAG-Anything</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;25,895</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;25,896</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/HKUDS/RAG-Anything/pull/648">#648</a> fix(resilience): expire individual failures in the circuit breaker window</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/chidiwilliams/buzz"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>buzz</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,747</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,750</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/chidiwilliams/buzz/pull/1810">#1810</a> Keep video playback available when ffprobe reports an invalid duration</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/rany2/edge-tts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>edge-tts</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,043</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,044</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/rany2/edge-tts/pull/573">#573</a> fix: read --file only once when detecting the text encoding</td>
   </tr>
   <tr>
@@ -130,7 +135,7 @@ Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-rad
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/sktime/sktime"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sktime</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;10,178</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;10,179</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/sktime/sktime/pull/12329">#12329</a> [DOC] Show how to compute distances between unequal-length time series</td>
   </tr>
   <tr>
@@ -150,7 +155,7 @@ Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-rad
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/datajuicer/data-juicer"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>data-juicer</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,374</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,375</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/datajuicer/data-juicer/pull/1702">#1702</a> fix(mapper): preserve text after LaTeX line breaks before appendix names</td>
   </tr>
   <tr>
@@ -160,7 +165,7 @@ Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-rad
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/pylint-dev/pylint"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>pylint</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;5,762</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;5,763</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/pylint-dev/pylint/pull/12275">#12275</a> Isolate the Windows initializer test from package precedence checks</td>
   </tr>
   <tr>
@@ -185,7 +190,7 @@ Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-rad
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/microsoft/FLAML"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>FLAML</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,446</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,447</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/microsoft/FLAML/pull/1785">#1785</a> Fix the NLTK tokenizer download for summarization</summary><div><a href="https://github.com/microsoft/FLAML/pull/1752">#1752</a> test: run panel forecasting without downloading Stallion data</div><div><a href="https://github.com/microsoft/FLAML/pull/1751">#1751</a> test: run multivariate energy forecasting tests without downloading a CSV</div><a href="https://github.com/microsoft/FLAML/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -200,7 +205,7 @@ Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-rad
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/RUC-NLPIR/FlashRAG"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>FlashRAG</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,636</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,635</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/RUC-NLPIR/FlashRAG/pull/309">#309</a> fix(dataset): sample Parquet rows before decoding images</td>
   </tr>
   <tr>
@@ -230,12 +235,12 @@ Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-rad
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/Paca-AI/paca"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>paca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,253</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,255</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Paca-AI/paca/pull/1184">#1184</a> docs: match bundled RustFS upload URLs to the public web origin</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/Aratako/Irodori-TTS"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Irodori-TTS</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,127</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,128</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Aratako/Irodori-TTS/pull/92">#92</a> Prevent PCM clipping when generated WAV samples exceed full scale</td>
   </tr>
   <tr>
@@ -355,7 +360,7 @@ Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-rad
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/Motphys/MotrixLab"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>MotrixLab</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;184</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;185</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Motphys/MotrixLab/pull/308">#308</a> test(fastsac): check replay coverage and transition alignment across updates (#143)</td>
   </tr>
   </tbody>
