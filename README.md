@@ -22,9 +22,9 @@
 ## <picture><img src="./assets/icons/crystal.svg" width="28" align="absmiddle" alt=""></picture> Open source
 
 <!-- contributions:start -->
-**129 merged PRs** across **67 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
+**131 merged PRs** across **67 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
 
-Latest merge · 2027-01-01 (UTC+8) · [ML Engineering #165 · Enforce the subprocess timeout in testing\_utils](https://github.com/stas00/ml-engineering/pull/165)
+Latest merge · 2027-01-01 (UTC+8) · [OnnxSlim #463 · Infer Unsqueeze output rank from the length of runtime axes](https://github.com/inisis/OnnxSlim/pull/463)
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
@@ -61,12 +61,12 @@ Latest merge · 2027-01-01 (UTC+8) · [ML Engineering #165 · Enforce the subpro
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/openclaw/openclaw"><picture><img src="./assets/icons/openclaw.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenClaw</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,192</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,194</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/openclaw/openclaw/pull/227180">#227180</a> fix: cancel pending child placement when the parent session stops</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/stablyai/orca"><picture><img src="./assets/icons/orca.svg" width="26" align="absmiddle" alt=""></picture> <strong>Orca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,994</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;228,043</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/stablyai/orca/pull/72894">#72894</a> fix(jira): resolve moved issues from their old keys and links</td>
   </tr>
   <tr>
@@ -76,7 +76,7 @@ Latest merge · 2027-01-01 (UTC+8) · [ML Engineering #165 · Enforce the subpro
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/infiniflow/ragflow"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAGFlow</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,449</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,452</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/infiniflow/ragflow/pull/24483">#24483</a> docs(api): describe the pending chunk returned by add requests</td>
   </tr>
   <tr>
@@ -100,7 +100,7 @@ Latest merge · 2027-01-01 (UTC+8) · [ML Engineering #165 · Enforce the subpro
   <tbody>
   <tr>
     <td valign="middle"><a href="https://github.com/Shubhamsaboo/awesome-llm-apps"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>awesome-llm-apps</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,157</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,159</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1750">#1750</a> fix(release-radar): honor npm GitHub shorthand when choosing the release feed</td>
   </tr>
   <tr>
@@ -110,7 +110,7 @@ Latest merge · 2027-01-01 (UTC+8) · [ML Engineering #165 · Enforce the subpro
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/harvard-edge/cs249r_book"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>cs249r_book</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;30,856</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;30,857</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/harvard-edge/cs249r_book/pull/2261">#2261</a> mlsysim: validate both response counts before computing target shares</td>
   </tr>
   <tr>
@@ -120,8 +120,8 @@ Latest merge · 2027-01-01 (UTC+8) · [ML Engineering #165 · Enforce the subpro
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/chidiwilliams/buzz"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>buzz</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,752</td>
-    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/chidiwilliams/buzz/pull/1810">#1810</a> Keep video playback available when ffprobe reports an invalid duration</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,753</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/chidiwilliams/buzz/pull/1820">#1820</a> Keep word timestamps when an API returns both words and segments</summary><div><a href="https://github.com/chidiwilliams/buzz/pull/1810">#1810</a> Keep video playback available when ffprobe reports an invalid duration</div><a href="https://github.com/chidiwilliams/buzz/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/rany2/edge-tts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>edge-tts</strong></a></td>
@@ -180,12 +180,12 @@ Latest merge · 2027-01-01 (UTC+8) · [ML Engineering #165 · Enforce the subpro
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>lmms-eval</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,543</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,544</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2127">#2127</a> docs: explain how to reproduce a sample window and control the few-shot seed</summary><div><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2114">#2114</a> docs: align the AIR-Bench and SEED-Bench examples with bundled tasks</div><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/open-compass/VLMEvalKit"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>VLMEvalKit</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,529</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,530</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/open-compass/VLMEvalKit/pull/2025">#2025</a> [Fix] Keep MMLongBench DocumentQA judge scores on the binary scale</td>
   </tr>
   <tr>
@@ -280,7 +280,7 @@ Latest merge · 2027-01-01 (UTC+8) · [ML Engineering #165 · Enforce the subpro
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/Tencent/WePocketModel"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>WePocketModel</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,312</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,313</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Tencent/WePocketModel/pull/50">#50</a> Preserve Unicode line separators in fine-tuning JSONL records</td>
   </tr>
   <tr>
@@ -346,7 +346,7 @@ Latest merge · 2027-01-01 (UTC+8) · [ML Engineering #165 · Enforce the subpro
   <tr>
     <td valign="middle"><a href="https://github.com/inisis/OnnxSlim"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>OnnxSlim</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;528</td>
-    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/inisis/OnnxSlim/pull/456">#456</a> Keep Dropout when training is possible or the mask is used</summary><div><a href="https://github.com/inisis/OnnxSlim/pull/441">#441</a> Keep MatMul weights lazy when the bias prevents Gemm fusion</div><div><a href="https://github.com/inisis/OnnxSlim/pull/440">#440</a> Preserve scalar rank in generated ONNX Runtime inputs</div><a href="https://github.com/inisis/OnnxSlim/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/inisis/OnnxSlim/pull/463">#463</a> Infer Unsqueeze output rank from the length of runtime axes</summary><div><a href="https://github.com/inisis/OnnxSlim/pull/456">#456</a> Keep Dropout when training is possible or the mask is used</div><div><a href="https://github.com/inisis/OnnxSlim/pull/441">#441</a> Keep MatMul weights lazy when the bias prevents Gemm fusion</div><div><a href="https://github.com/inisis/OnnxSlim/pull/440">#440</a> Preserve scalar rank in generated ONNX Runtime inputs</div><a href="https://github.com/inisis/OnnxSlim/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/linuxscout/pyarabic"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>pyarabic</strong></a></td>
