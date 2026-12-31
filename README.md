@@ -22,51 +22,51 @@
 ## <picture><img src="./assets/icons/crystal.svg" width="28" align="absmiddle" alt=""></picture> Open source
 
 <!-- contributions:start -->
-**105 merged PRs** across **56 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
+**116 merged PRs** across **62 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
 
-Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the latest saved steps when ranking is unavailable](https://github.com/modelscope/FunASR/pull/4498)
+Latest merge · 2026-12-31 (UTC+8) · [RAG-Anything #648 · fix(resilience): expire individual failures in the circuit breaker window](https://github.com/HKUDS/RAG-Anything/pull/648)
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
   <tbody>
   <tr>
     <td valign="middle"><a href="https://github.com/embeddings-benchmark/mteb"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>MTEB</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,565</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,568</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>25 PRs</strong> merged<br><a href="https://github.com/embeddings-benchmark/mteb/pull/6697">#6697</a> fix: keep scores from repeated task selections in select_tasks</summary><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6503">#6503</a> ci: serialize GitHub Pages deployments</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6504">#6504</a> ci: use the locked hf CLI for leaderboard updates</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6487">#6487</a> fix: resume missing subsets represented by NaN in cached results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6467">#6467</a> fix: avoid appending an unchanged model card results table twice</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6466">#6466</a> fix: require --model-name in create-model-results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6453">#6453</a> fix: exclude missing subset scores from Hub task exports</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6452">#6452</a> fix: check the dataset revision when resuming null subset scores</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6451">#6451</a> fix: check the Hub item type when syncing benchmark datasets</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6450">#6450</a> fix: preserve saved results when JSON serialization fails</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6449">#6449</a> fix: load plain results under cache roots named experiments</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6448">#6448</a> fix: reject mixed benchmark and task filters in either order</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6446">#6446</a> fix: escape task metadata in LaTeX exports without escaping citations</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6445">#6445</a> fix: avoid invalid division for empty label sets in hamming_score</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6444">#6444</a> docs: use mteb.evaluate in generated benchmark cards</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6443">#6443</a> fix: keep registered task order when listing benchmarks</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6442">#6442</a> fix: reject a bare revision string in BenchmarkResults.select_models</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6429">#6429</a> fix: keep the evaluated dataset revision in Hub exports</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6440">#6440</a> fix: preserve columns when exporting an empty task selection</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6433">#6433</a> fix: preserve historical MTEB versions when converting and merging results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6428">#6428</a> fix: reuse task iterators across model submissions</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6427">#6427</a> docs: show split overlap in the task overview</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6423">#6423</a> docs: link superseded tasks to their replacements in the overview</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6421">#6421</a> fix: keep an explicit empty task selection empty in get_tasks</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6417">#6417</a> fix: accept task names in BenchmarkResults.select_tasks</div><a href="https://github.com/embeddings-benchmark/mteb/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 25 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ludwig-ai/ludwig"><picture><img src="./assets/icons/ludwig.svg" width="26" align="absmiddle" alt=""></picture> <strong>Ludwig</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,797</td>
-    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ludwig-ai/ludwig/pull/4339">#4339</a> fix(preference): stabilize GRPO reward normalization and KL in low precision</summary><div><a href="https://github.com/ludwig-ai/ludwig/pull/4334">#4334</a> fix(preference): keep ignored logits out of response scores and gradients</div><a href="https://github.com/ludwig-ai/ludwig/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/ludwig-ai/ludwig/pull/4341">#4341</a> fix(preference): avoid NaN gradients on clipped GRPO importance ratios</summary><div><a href="https://github.com/ludwig-ai/ludwig/pull/4339">#4339</a> fix(preference): stabilize GRPO reward normalization and KL in low precision</div><div><a href="https://github.com/ludwig-ai/ludwig/pull/4334">#4334</a> fix(preference): keep ignored logits out of response scores and gradients</div><a href="https://github.com/ludwig-ai/ludwig/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/huggingface/sentence-transformers"><picture><img src="./assets/icons/sentence.svg" width="26" align="absmiddle" alt=""></picture> <strong>Sentence Transformers</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;19,446</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;19,447</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/huggingface/sentence-transformers/pull/4776">#4776</a> [fix] Reject empty multi-vector distillation evaluation batches</summary><div><a href="https://github.com/huggingface/sentence-transformers/pull/4641">#4641</a> Avoid duplicate evaluator CSV columns for repeated similarity names</div><div><a href="https://github.com/huggingface/sentence-transformers/pull/4642">#4642</a> Reject empty sentence pairs before MSE evaluation</div><a href="https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/mlfoundations/open_clip"><picture><img src="./assets/icons/openclip.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenCLIP</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;14,348</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;14,347</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/mlfoundations/open_clip/pull/1363">#1363</a> Use the same WebDataset image and text keys for filtering and renaming</summary><div><a href="https://github.com/mlfoundations/open_clip/pull/1343">#1343</a> fix(eval): keep zero-shot weights finite when prompt embeddings cancel</div><a href="https://github.com/mlfoundations/open_clip/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/modelscope/FunASR"><picture><img src="./assets/icons/funasr.svg" width="26" align="absmiddle" alt=""></picture> <strong>FunASR</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;21,518</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;21,523</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/modelscope/FunASR/pull/4498">#4498</a> fix(train): average the latest saved steps when ranking is unavailable</summary><div><a href="https://github.com/modelscope/FunASR/pull/4488">#4488</a> fix(metrics): reject conflicting labels for the same speaker verification trial</div><div><a href="https://github.com/modelscope/FunASR/pull/4473">#4473</a> fix(metrics): count the first utterance in WER when one input has a UTF-8 BOM</div><div><a href="https://github.com/modelscope/FunASR/pull/4435">#4435</a> fix(metrics): reject non-finite speaker scores before computing minDCF</div><a href="https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ultralytics/ultralytics"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>Ultralytics</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,646</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,651</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ultralytics/ultralytics/pull/28079">#28079</a> Fix plotting and saving predictions on rotated NumPy images</summary><div><a href="https://github.com/ultralytics/ultralytics/pull/28061">#28061</a> Fix wrong detections when filtering NumPy results with a PyTorch mask</div><a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/openclaw/openclaw"><picture><img src="./assets/icons/openclaw.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenClaw</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,081</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,148</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/openclaw/openclaw/pull/227180">#227180</a> fix: cancel pending child placement when the parent session stops</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/stablyai/orca"><picture><img src="./assets/icons/orca.svg" width="26" align="absmiddle" alt=""></picture> <strong>Orca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;224,724</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;226,071</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/stablyai/orca/pull/72894">#72894</a> fix(jira): resolve moved issues from their old keys and links</td>
   </tr>
   <tr>
@@ -76,47 +76,62 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/infiniflow/ragflow"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAGFlow</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;96,979</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,233</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/infiniflow/ragflow/pull/24483">#24483</a> docs(api): describe the pending chunk returned by add requests</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ultralytics/yolov5"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>YOLOv5</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;58,400</td>
-    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/ultralytics/yolov5/pull/13967">#13967</a> Handle background-only validation with no detections</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;58,397</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ultralytics/yolov5/pull/13968">#13968</a> Handle single-channel NumPy images in AutoShape</summary><div><a href="https://github.com/ultralytics/yolov5/pull/13967">#13967</a> Handle background-only validation with no detections</div><a href="https://github.com/ultralytics/yolov5/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/stas00/ml-engineering"><picture><img src="./assets/icons/sentence.svg" width="26" align="absmiddle" alt=""></picture> <strong>ML Engineering</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;19,915</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;19,918</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/stas00/ml-engineering/pull/164">#164</a> Treat tmpfs dataset caches as local to each node</summary><div><a href="https://github.com/stas00/ml-engineering/pull/163">#163</a> Shrink each selected checkpoint once in the requested directory</div><div><a href="https://github.com/stas00/ml-engineering/pull/162">#162</a> Show when gradient accumulation saves communication in PyTorch DDP</div><a href="https://github.com/stas00/ml-engineering/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
   </tr>
   </tbody>
 </table>
 
 <details>
-<summary><strong>44 more projects</strong></summary>
+<summary><strong>50 more projects</strong></summary>
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
   <tbody>
   <tr>
+    <td valign="middle"><a href="https://github.com/nicolargo/glances"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>glances</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;34,173</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/nicolargo/glances/pull/4060">#4060</a> fix(llm_reporter): read overall health from the status line</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/HKUDS/RAG-Anything"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAG-Anything</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;25,895</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/HKUDS/RAG-Anything/pull/648">#648</a> fix(resilience): expire individual failures in the circuit breaker window</td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/chidiwilliams/buzz"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>buzz</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,742</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/chidiwilliams/buzz/pull/1810">#1810</a> Keep video playback available when ffprobe reports an invalid duration</td>
+  </tr>
+  <tr>
     <td valign="middle"><a href="https://github.com/rany2/edge-tts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>edge-tts</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,029</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,031</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/rany2/edge-tts/pull/573">#573</a> fix: read --file only once when detecting the text encoding</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/QuentinFuxa/WhisperLiveKit"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>WhisperLiveKit</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,506</td>
-    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/QuentinFuxa/WhisperLiveKit/pull/560">#560</a> Treat straight single quotes as punctuation outside words in WER</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,509</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/QuentinFuxa/WhisperLiveKit/pull/569">#569</a> Let wlk bench validate translation flags against --config</summary><div><a href="https://github.com/QuentinFuxa/WhisperLiveKit/pull/560">#560</a> Treat straight single quotes as punctuation outside words in WER</div><a href="https://github.com/QuentinFuxa/WhisperLiveKit/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/sktime/sktime"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sktime</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;10,176</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;10,178</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/sktime/sktime/pull/12329">#12329</a> [DOC] Show how to compute distances between unequal-length time series</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/python-visualization/folium"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>folium</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,426</td>
-    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/python-visualization/folium/pull/2506">#2506</a> Handle null properties when styling TopoJson layers</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/python-visualization/folium/pull/2568">#2568</a> Use each map’s own layers in DualMap.on and DualMap.once callbacks</summary><div><a href="https://github.com/python-visualization/folium/pull/2506">#2506</a> Handle null properties when styling TopoJson layers</div><a href="https://github.com/python-visualization/folium/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/vladmandic/sdnext"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sdnext</strong></a></td>
@@ -125,37 +140,37 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/datajuicer/data-juicer"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>data-juicer</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,368</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,372</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/datajuicer/data-juicer/pull/1702">#1702</a> fix(mapper): preserve text after LaTeX line breaks before appendix names</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/modelscope/FunClip"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>FunClip</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;6,748</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;6,749</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/modelscope/FunClip/pull/325">#325</a> Keep 1.25 and 125 distinct when selecting transcript clips</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/pylint-dev/pylint"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>pylint</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;5,761</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;5,762</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/pylint-dev/pylint/pull/12275">#12275</a> Isolate the Windows initializer test from package precedence checks</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/obss/sahi"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sahi</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;5,671</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;5,672</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/obss/sahi/pull/1678">#1678</a> fix(annotation): 🐛 prevent overflow when converting COCO boxes to corner coordinates</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/RUCAIBox/RecBole"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>RecBole</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,651</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,652</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/RUCAIBox/RecBole/pull/2249">#2249</a> Fix KGAT initialization by normalizing the existing COO graph</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>lmms-eval</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,545</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,543</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2114">#2114</a> docs: align the AIR-Bench and SEED-Bench examples with bundled tasks</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/open-compass/VLMEvalKit"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>VLMEvalKit</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,528</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;4,529</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/open-compass/VLMEvalKit/pull/2025">#2025</a> [Fix] Keep MMLongBench DocumentQA judge scores on the binary scale</td>
   </tr>
   <tr>
@@ -165,7 +180,7 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/modelscope/evalscope"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>evalscope</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,882</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,885</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/modelscope/evalscope/pull/2538">#2538</a> fix(perf): preserve complete embedding requests from line_by_line</td>
   </tr>
   <tr>
@@ -180,7 +195,7 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/opengeos/geoai"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>geoai</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,576</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,575</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/opengeos/geoai/pull/1198">#1198</a> fix(metrics): accept bfloat16 probability maps in segmentation reports</td>
   </tr>
   <tr>
@@ -190,7 +205,7 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ekzhu/datasketch"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>datasketch</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,007</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,009</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/ekzhu/datasketch/pull/507">#507</a> Restore HNSW graph state if a distance call fails during hard removal</td>
   </tr>
   <tr>
@@ -205,18 +220,18 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/Paca-AI/paca"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>paca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,250</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,252</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Paca-AI/paca/pull/1184">#1184</a> docs: match bundled RustFS upload URLs to the public web origin</td>
   </tr>
   <tr>
-    <td valign="middle"><a href="https://github.com/WenjieDu/PyPOTS"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>PyPOTS</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,109</td>
-    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/WenjieDu/PyPOTS/pull/1066">#1066</a> test(grud): cover singleton axes in HDF5 samples</td>
+    <td valign="middle"><a href="https://github.com/Aratako/Irodori-TTS"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Irodori-TTS</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,117</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Aratako/Irodori-TTS/pull/92">#92</a> Prevent PCM clipping when generated WAV samples exceed full scale</td>
   </tr>
   <tr>
-    <td valign="middle"><a href="https://github.com/Aratako/Irodori-TTS"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Irodori-TTS</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,104</td>
-    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Aratako/Irodori-TTS/pull/92">#92</a> Prevent PCM clipping when generated WAV samples exceed full scale</td>
+    <td valign="middle"><a href="https://github.com/WenjieDu/PyPOTS"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>PyPOTS</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,110</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/WenjieDu/PyPOTS/pull/1066">#1066</a> test(grud): cover singleton axes in HDF5 samples</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/johannfaouzi/pyts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>pyts</strong></a></td>
@@ -225,12 +240,17 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/snap-stanford/memorilla"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>memorilla</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,750</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,752</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/snap-stanford/memorilla/pull/41">#41</a> Count clipped token overlap in one pass per string for token F1</td>
   </tr>
   <tr>
+    <td valign="middle"><a href="https://github.com/open-thought/reasoning-gym"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>reasoning-gym</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,586</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/open-thought/reasoning-gym/pull/647">#647</a> Reject invalid vertex assignments in graph coloring scores</td>
+  </tr>
+  <tr>
     <td valign="middle"><a href="https://github.com/BrianPugh/cyclopts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>cyclopts</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,323</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,324</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/BrianPugh/cyclopts/pull/1268">#1268</a> fix(help): render unnamed Flag defaults without transforming None</td>
   </tr>
   <tr>
@@ -245,12 +265,12 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/inclusionAI/AntOmniEvo"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>AntOmniEvo</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,235</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,236</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/inclusionAI/AntOmniEvo/pull/69">#69</a> fix(evaluator): honor unqualified AppWorld latency metrics</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/mozilla-ai/otari"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>otari</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,159</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,160</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/mozilla-ai/otari/pull/4290">#4290</a> fix(files): forward images to Mistral 5 Flash and Nano</td>
   </tr>
   <tr>
@@ -261,11 +281,11 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
   <tr>
     <td valign="middle"><a href="https://github.com/agi-brain/xuance"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>xuance</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,121</td>
-    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/agi-brain/xuance/pull/227">#227</a> Fix the sampling range and normalized importance weights in PerOffPolicyBuffer</td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/agi-brain/xuance/pull/230">#230</a> [Fix] Restore PyTorch on-policy evaluation with DummyVecEnv</summary><div><a href="https://github.com/agi-brain/xuance/pull/227">#227</a> Fix the sampling range and normalized importance weights in PerOffPolicyBuffer</div><a href="https://github.com/agi-brain/xuance/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/harehare/mq"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>mq</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,104</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,105</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/harehare/mq/pull/3346">#3346</a> 📝 docs(help): add executable Markdown node examples</td>
   </tr>
   <tr>
@@ -280,7 +300,7 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/MigoXLab/dingo"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>dingo</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;773</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;774</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/MigoXLab/dingo/pull/597">#597</a> fix(retrieval): average MTEB scores across subsets and splits</summary><div><a href="https://github.com/MigoXLab/dingo/pull/584">#584</a> fix(retrieval): keep non-Latin letters in title matching</div><a href="https://github.com/MigoXLab/dingo/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -294,6 +314,11 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/DataScienceUIBK/Rankify/pull/198">#198</a> Keep all answer aliases when computing BERTScore</summary><div><a href="https://github.com/DataScienceUIBK/Rankify/pull/178">#178</a> fix(metrics): use the closest reference length for BLEU brevity penalties</div><a href="https://github.com/DataScienceUIBK/Rankify/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
+    <td valign="middle"><a href="https://github.com/PyCQA/docformatter"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>docformatter</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;601</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/PyCQA/docformatter/pull/493">#493</a> fix: report missing input paths alongside valid Python files</td>
+  </tr>
+  <tr>
     <td valign="middle"><a href="https://github.com/inisis/OnnxSlim"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>OnnxSlim</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;528</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/inisis/OnnxSlim/pull/456">#456</a> Keep Dropout when training is possible or the mask is used</summary><div><a href="https://github.com/inisis/OnnxSlim/pull/441">#441</a> Keep MatMul weights lazy when the bias prevents Gemm fusion</div><div><a href="https://github.com/inisis/OnnxSlim/pull/440">#440</a> Preserve scalar rank in generated ONNX Runtime inputs</div><a href="https://github.com/inisis/OnnxSlim/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
@@ -304,13 +329,18 @@ Latest merge · 2026-12-30 (UTC+8) · [FunASR #4498 · fix(train): average the l
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/linuxscout/pyarabic/pull/121">#121</a> Keep decomposed Arabic letters together in both tokenizers</td>
   </tr>
   <tr>
+    <td valign="middle"><a href="https://github.com/SynaLinks/synalinks"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>synalinks</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;472</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/SynaLinks/synalinks/pull/525">#525</a> feat(metrics): average token overlap scores per sample by default</td>
+  </tr>
+  <tr>
     <td valign="middle"><a href="https://github.com/davidjurgens/potato"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>potato</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;463</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;464</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/davidjurgens/potato/pull/217">#217</a> fix(trace-converter): keep explicit empty OpenInference retrievals</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/mikamikasuki/forest"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>forest</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;330</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;331</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/mikamikasuki/forest/pull/760">#760</a> Keep edited run configurations from relabeling previous measurements</td>
   </tr>
   <tr>
