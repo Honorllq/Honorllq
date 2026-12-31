@@ -22,9 +22,9 @@
 ## <picture><img src="./assets/icons/crystal.svg" width="28" align="absmiddle" alt=""></picture> Open source
 
 <!-- contributions:start -->
-**125 merged PRs** across **65 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
+**126 merged PRs** across **66 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
 
-Latest merge · 2026-12-31 (UTC+8) · [Ludwig #4350 · fix(trainers): reject non-finite GRPO rewards before updating the policy](https://github.com/ludwig-ai/ludwig/pull/4350)
+Latest merge · 2026-12-31 (UTC+8) · [contextualbandits #91 · Include the final partial batch in evaluateFullyLabeled](https://github.com/david-cortes/contextualbandits/pull/91)
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
@@ -56,17 +56,17 @@ Latest merge · 2026-12-31 (UTC+8) · [Ludwig #4350 · fix(trainers): reject non
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ultralytics/ultralytics"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>Ultralytics</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,661</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,662</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ultralytics/ultralytics/pull/28079">#28079</a> Fix plotting and saving predictions on rotated NumPy images</summary><div><a href="https://github.com/ultralytics/ultralytics/pull/28061">#28061</a> Fix wrong detections when filtering NumPy results with a PyTorch mask</div><a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/openclaw/openclaw"><picture><img src="./assets/icons/openclaw.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenClaw</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,191</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,192</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/openclaw/openclaw/pull/227180">#227180</a> fix: cancel pending child placement when the parent session stops</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/stablyai/orca"><picture><img src="./assets/icons/orca.svg" width="26" align="absmiddle" alt=""></picture> <strong>Orca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,734</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,820</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/stablyai/orca/pull/72894">#72894</a> fix(jira): resolve moved issues from their old keys and links</td>
   </tr>
   <tr>
@@ -76,7 +76,7 @@ Latest merge · 2026-12-31 (UTC+8) · [Ludwig #4350 · fix(trainers): reject non
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/infiniflow/ragflow"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAGFlow</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,437</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,442</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/infiniflow/ragflow/pull/24483">#24483</a> docs(api): describe the pending chunk returned by add requests</td>
   </tr>
   <tr>
@@ -93,7 +93,7 @@ Latest merge · 2026-12-31 (UTC+8) · [Ludwig #4350 · fix(trainers): reject non
 </table>
 
 <details>
-<summary><strong>53 more projects</strong></summary>
+<summary><strong>54 more projects</strong></summary>
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
@@ -110,7 +110,7 @@ Latest merge · 2026-12-31 (UTC+8) · [Ludwig #4350 · fix(trainers): reject non
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/harvard-edge/cs249r_book"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>cs249r_book</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;30,854</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;30,855</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/harvard-edge/cs249r_book/pull/2261">#2261</a> mlsysim: validate both response counts before computing target shares</td>
   </tr>
   <tr>
@@ -120,7 +120,7 @@ Latest merge · 2026-12-31 (UTC+8) · [Ludwig #4350 · fix(trainers): reject non
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/chidiwilliams/buzz"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>buzz</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,751</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,752</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/chidiwilliams/buzz/pull/1810">#1810</a> Keep video playback available when ffprobe reports an invalid duration</td>
   </tr>
   <tr>
@@ -205,7 +205,7 @@ Latest merge · 2026-12-31 (UTC+8) · [Ludwig #4350 · fix(trainers): reject non
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/RUC-NLPIR/FlashRAG"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>FlashRAG</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,635</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,634</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/RUC-NLPIR/FlashRAG/pull/309">#309</a> fix(dataset): sample Parquet rows before decoding images</td>
   </tr>
   <tr>
@@ -312,6 +312,11 @@ Latest merge · 2026-12-31 (UTC+8) · [Ludwig #4350 · fix(trainers): reject non
     <td valign="middle"><a href="https://github.com/huggingface/Repo2RLEnv"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Repo2RLEnv</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;918</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/huggingface/Repo2RLEnv/pull/433">#433</a> log_parsers: keep spaces in pytest subtest paths</summary><div><a href="https://github.com/huggingface/Repo2RLEnv/pull/396">#396</a> pr_runtime: target Go packages before test binary arguments</div><a href="https://github.com/huggingface/Repo2RLEnv/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+  </tr>
+  <tr>
+    <td valign="middle"><a href="https://github.com/david-cortes/contextualbandits"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>contextualbandits</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;845</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/david-cortes/contextualbandits/pull/91">#91</a> Include the final partial batch in evaluateFullyLabeled</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/MigoXLab/dingo"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>dingo</strong></a></td>
