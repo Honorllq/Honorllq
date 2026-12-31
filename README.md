@@ -22,9 +22,9 @@
 ## <picture><img src="./assets/icons/crystal.svg" width="28" align="absmiddle" alt=""></picture> Open source
 
 <!-- contributions:start -->
-**128 merged PRs** across **67 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
+**129 merged PRs** across **67 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
 
-Latest merge · 2027-01-01 (UTC+8) · [FunASR #4536 · fix(train): use scheduler defaults when scheduler\_conf is missing or null](https://github.com/modelscope/FunASR/pull/4536)
+Latest merge · 2027-01-01 (UTC+8) · [ML Engineering #165 · Enforce the subprocess timeout in testing\_utils](https://github.com/stas00/ml-engineering/pull/165)
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
@@ -46,7 +46,7 @@ Latest merge · 2027-01-01 (UTC+8) · [FunASR #4536 · fix(train): use scheduler
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/mlfoundations/open_clip"><picture><img src="./assets/icons/openclip.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenCLIP</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;14,347</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;14,348</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/mlfoundations/open_clip/pull/1363">#1363</a> Use the same WebDataset image and text keys for filtering and renaming</summary><div><a href="https://github.com/mlfoundations/open_clip/pull/1343">#1343</a> fix(eval): keep zero-shot weights finite when prompt embeddings cancel</div><a href="https://github.com/mlfoundations/open_clip/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -61,12 +61,12 @@ Latest merge · 2027-01-01 (UTC+8) · [FunASR #4536 · fix(train): use scheduler
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/openclaw/openclaw"><picture><img src="./assets/icons/openclaw.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenClaw</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,190</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,192</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/openclaw/openclaw/pull/227180">#227180</a> fix: cancel pending child placement when the parent session stops</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/stablyai/orca"><picture><img src="./assets/icons/orca.svg" width="26" align="absmiddle" alt=""></picture> <strong>Orca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,955</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,994</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/stablyai/orca/pull/72894">#72894</a> fix(jira): resolve moved issues from their old keys and links</td>
   </tr>
   <tr>
@@ -76,7 +76,7 @@ Latest merge · 2027-01-01 (UTC+8) · [FunASR #4536 · fix(train): use scheduler
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/infiniflow/ragflow"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAGFlow</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,447</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,449</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/infiniflow/ragflow/pull/24483">#24483</a> docs(api): describe the pending chunk returned by add requests</td>
   </tr>
   <tr>
@@ -87,7 +87,7 @@ Latest merge · 2027-01-01 (UTC+8) · [FunASR #4536 · fix(train): use scheduler
   <tr>
     <td valign="middle"><a href="https://github.com/stas00/ml-engineering"><picture><img src="./assets/icons/sentence.svg" width="26" align="absmiddle" alt=""></picture> <strong>ML Engineering</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;19,919</td>
-    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/stas00/ml-engineering/pull/164">#164</a> Treat tmpfs dataset caches as local to each node</summary><div><a href="https://github.com/stas00/ml-engineering/pull/163">#163</a> Shrink each selected checkpoint once in the requested directory</div><div><a href="https://github.com/stas00/ml-engineering/pull/162">#162</a> Show when gradient accumulation saves communication in PyTorch DDP</div><a href="https://github.com/stas00/ml-engineering/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/stas00/ml-engineering/pull/165">#165</a> Enforce the subprocess timeout in testing_utils</summary><div><a href="https://github.com/stas00/ml-engineering/pull/164">#164</a> Treat tmpfs dataset caches as local to each node</div><div><a href="https://github.com/stas00/ml-engineering/pull/163">#163</a> Shrink each selected checkpoint once in the requested directory</div><div><a href="https://github.com/stas00/ml-engineering/pull/162">#162</a> Show when gradient accumulation saves communication in PyTorch DDP</div><a href="https://github.com/stas00/ml-engineering/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
   </tr>
   </tbody>
 </table>
@@ -100,7 +100,7 @@ Latest merge · 2027-01-01 (UTC+8) · [FunASR #4536 · fix(train): use scheduler
   <tbody>
   <tr>
     <td valign="middle"><a href="https://github.com/Shubhamsaboo/awesome-llm-apps"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>awesome-llm-apps</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,155</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,157</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1750">#1750</a> fix(release-radar): honor npm GitHub shorthand when choosing the release feed</td>
   </tr>
   <tr>
@@ -125,7 +125,7 @@ Latest merge · 2027-01-01 (UTC+8) · [FunASR #4536 · fix(train): use scheduler
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/rany2/edge-tts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>edge-tts</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,046</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,047</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/rany2/edge-tts/pull/573">#573</a> fix: read --file only once when detecting the text encoding</td>
   </tr>
   <tr>
@@ -230,7 +230,7 @@ Latest merge · 2027-01-01 (UTC+8) · [FunASR #4536 · fix(train): use scheduler
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/lumeland/lume"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>lume</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,324</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,325</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/lumeland/lume/pull/893">#893</a> Fix virtual Typst source paths on Windows</td>
   </tr>
   <tr>
