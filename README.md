@@ -22,16 +22,16 @@
 ## <picture><img src="./assets/icons/crystal.svg" width="28" align="absmiddle" alt=""></picture> Open source
 
 <!-- contributions:start -->
-**118 merged PRs** across **63 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
+**120 merged PRs** across **64 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
 
-Latest merge · 2026-12-31 (UTC+8) · [DataFlow #649 · fix(reasoning): average the middle two token lengths for even datasets](https://github.com/OpenDCAI/DataFlow/pull/649)
+Latest merge · 2026-12-31 (UTC+8) · [awesome-llm-apps #1750 · fix(release-radar): honor npm GitHub shorthand when choosing the release feed](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1750)
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
   <tbody>
   <tr>
     <td valign="middle"><a href="https://github.com/embeddings-benchmark/mteb"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>MTEB</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,568</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,569</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>25 PRs</strong> merged<br><a href="https://github.com/embeddings-benchmark/mteb/pull/6697">#6697</a> fix: keep scores from repeated task selections in select_tasks</summary><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6503">#6503</a> ci: serialize GitHub Pages deployments</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6504">#6504</a> ci: use the locked hf CLI for leaderboard updates</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6487">#6487</a> fix: resume missing subsets represented by NaN in cached results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6467">#6467</a> fix: avoid appending an unchanged model card results table twice</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6466">#6466</a> fix: require --model-name in create-model-results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6453">#6453</a> fix: exclude missing subset scores from Hub task exports</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6452">#6452</a> fix: check the dataset revision when resuming null subset scores</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6451">#6451</a> fix: check the Hub item type when syncing benchmark datasets</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6450">#6450</a> fix: preserve saved results when JSON serialization fails</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6449">#6449</a> fix: load plain results under cache roots named experiments</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6448">#6448</a> fix: reject mixed benchmark and task filters in either order</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6446">#6446</a> fix: escape task metadata in LaTeX exports without escaping citations</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6445">#6445</a> fix: avoid invalid division for empty label sets in hamming_score</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6444">#6444</a> docs: use mteb.evaluate in generated benchmark cards</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6443">#6443</a> fix: keep registered task order when listing benchmarks</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6442">#6442</a> fix: reject a bare revision string in BenchmarkResults.select_models</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6429">#6429</a> fix: keep the evaluated dataset revision in Hub exports</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6440">#6440</a> fix: preserve columns when exporting an empty task selection</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6433">#6433</a> fix: preserve historical MTEB versions when converting and merging results</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6428">#6428</a> fix: reuse task iterators across model submissions</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6427">#6427</a> docs: show split overlap in the task overview</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6423">#6423</a> docs: link superseded tasks to their replacements in the overview</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6421">#6421</a> fix: keep an explicit empty task selection empty in get_tasks</div><div><a href="https://github.com/embeddings-benchmark/mteb/pull/6417">#6417</a> fix: accept task names in BenchmarkResults.select_tasks</div><a href="https://github.com/embeddings-benchmark/mteb/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 25 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -51,7 +51,7 @@ Latest merge · 2026-12-31 (UTC+8) · [DataFlow #649 · fix(reasoning): average 
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/modelscope/FunASR"><picture><img src="./assets/icons/funasr.svg" width="26" align="absmiddle" alt=""></picture> <strong>FunASR</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;21,532</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;21,533</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/modelscope/FunASR/pull/4498">#4498</a> fix(train): average the latest saved steps when ranking is unavailable</summary><div><a href="https://github.com/modelscope/FunASR/pull/4488">#4488</a> fix(metrics): reject conflicting labels for the same speaker verification trial</div><div><a href="https://github.com/modelscope/FunASR/pull/4473">#4473</a> fix(metrics): count the first utterance in WER when one input has a UTF-8 BOM</div><div><a href="https://github.com/modelscope/FunASR/pull/4435">#4435</a> fix(metrics): reject non-finite speaker scores before computing minDCF</div><a href="https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -61,12 +61,12 @@ Latest merge · 2026-12-31 (UTC+8) · [DataFlow #649 · fix(reasoning): average 
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/openclaw/openclaw"><picture><img src="./assets/icons/openclaw.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenClaw</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,166</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,176</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/openclaw/openclaw/pull/227180">#227180</a> fix: cancel pending child placement when the parent session stops</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/stablyai/orca"><picture><img src="./assets/icons/orca.svg" width="26" align="absmiddle" alt=""></picture> <strong>Orca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,015</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;227,221</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/stablyai/orca/pull/72894">#72894</a> fix(jira): resolve moved issues from their old keys and links</td>
   </tr>
   <tr>
@@ -76,7 +76,7 @@ Latest merge · 2026-12-31 (UTC+8) · [DataFlow #649 · fix(reasoning): average 
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/infiniflow/ragflow"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAGFlow</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,381</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,397</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/infiniflow/ragflow/pull/24483">#24483</a> docs(api): describe the pending chunk returned by add requests</td>
   </tr>
   <tr>
@@ -93,11 +93,16 @@ Latest merge · 2026-12-31 (UTC+8) · [DataFlow #649 · fix(reasoning): average 
 </table>
 
 <details>
-<summary><strong>51 more projects</strong></summary>
+<summary><strong>52 more projects</strong></summary>
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
   <tbody>
+  <tr>
+    <td valign="middle"><a href="https://github.com/Shubhamsaboo/awesome-llm-apps"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>awesome-llm-apps</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,132</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1750">#1750</a> fix(release-radar): honor npm GitHub shorthand when choosing the release feed</td>
+  </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/nicolargo/glances"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>glances</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;34,177</td>
@@ -110,17 +115,17 @@ Latest merge · 2026-12-31 (UTC+8) · [DataFlow #649 · fix(reasoning): average 
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/chidiwilliams/buzz"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>buzz</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,746</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;23,747</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/chidiwilliams/buzz/pull/1810">#1810</a> Keep video playback available when ffprobe reports an invalid duration</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/rany2/edge-tts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>edge-tts</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,041</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,043</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/rany2/edge-tts/pull/573">#573</a> fix: read --file only once when detecting the text encoding</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/QuentinFuxa/WhisperLiveKit"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>WhisperLiveKit</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,511</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;11,512</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/QuentinFuxa/WhisperLiveKit/pull/569">#569</a> Let wlk bench validate translation flags against --config</summary><div><a href="https://github.com/QuentinFuxa/WhisperLiveKit/pull/560">#560</a> Treat straight single quotes as punctuation outside words in WER</div><a href="https://github.com/QuentinFuxa/WhisperLiveKit/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -141,7 +146,7 @@ Latest merge · 2026-12-31 (UTC+8) · [DataFlow #649 · fix(reasoning): average 
   <tr>
     <td valign="middle"><a href="https://github.com/vladmandic/sdnext"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sdnext</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,422</td>
-    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/vladmandic/sdnext/pull/5372">#5372</a> fix(cli): honor the requested frame rate and end trim in video extraction</summary><div><a href="https://github.com/vladmandic/sdnext/pull/5370">#5370</a> fix(cli): keep the last image inside a fixed-size grid with borders</div><div><a href="https://github.com/vladmandic/sdnext/pull/5371">#5371</a> test(cli): include the response body in the sdapi info fixture</div><a href="https://github.com/vladmandic/sdnext/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/vladmandic/sdnext/pull/5375">#5375</a> fix(cli): keep captioning a directory after skipping a sidecar</summary><div><a href="https://github.com/vladmandic/sdnext/pull/5372">#5372</a> fix(cli): honor the requested frame rate and end trim in video extraction</div><div><a href="https://github.com/vladmandic/sdnext/pull/5370">#5370</a> fix(cli): keep the last image inside a fixed-size grid with borders</div><div><a href="https://github.com/vladmandic/sdnext/pull/5371">#5371</a> test(cli): include the response body in the sdapi info fixture</div><a href="https://github.com/vladmandic/sdnext/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/datajuicer/data-juicer"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>data-juicer</strong></a></td>
@@ -185,7 +190,7 @@ Latest merge · 2026-12-31 (UTC+8) · [DataFlow #649 · fix(reasoning): average 
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/modelscope/evalscope"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>evalscope</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,887</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,889</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/modelscope/evalscope/pull/2538">#2538</a> fix(perf): preserve complete embedding requests from line_by_line</td>
   </tr>
   <tr>
@@ -205,7 +210,7 @@ Latest merge · 2026-12-31 (UTC+8) · [DataFlow #649 · fix(reasoning): average 
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/chaofengc/IQA-PyTorch"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>IQA-PyTorch</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,471</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,472</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/chaofengc/IQA-PyTorch/pull/344">#344</a> fix(benchmark): keep valid score and MOS pairs when a batch contains NaN</summary><div><a href="https://github.com/chaofengc/IQA-PyTorch/pull/343">#343</a> fix(bapps): register the 2AFC metric and score ties consistently</div><a href="https://github.com/chaofengc/IQA-PyTorch/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -225,12 +230,12 @@ Latest merge · 2026-12-31 (UTC+8) · [DataFlow #649 · fix(reasoning): average 
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/Paca-AI/paca"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>paca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,252</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,253</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Paca-AI/paca/pull/1184">#1184</a> docs: match bundled RustFS upload URLs to the public web origin</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/Aratako/Irodori-TTS"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Irodori-TTS</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,125</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,127</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Aratako/Irodori-TTS/pull/92">#92</a> Prevent PCM clipping when generated WAV samples exceed full scale</td>
   </tr>
   <tr>
