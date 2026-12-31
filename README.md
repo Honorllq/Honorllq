@@ -22,9 +22,9 @@
 ## <picture><img src="./assets/icons/crystal.svg" width="28" align="absmiddle" alt=""></picture> Open source
 
 <!-- contributions:start -->
-**132 merged PRs** across **68 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
+**133 merged PRs** across **68 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
 
-Latest merge · 2027-01-01 (UTC+8) · [Index-Translate #61 · fix(nativelong): read and write evaluation summaries as UTF-8](https://github.com/bilibili/Index-Translate/pull/61)
+Latest merge · 2027-01-01 (UTC+8) · [Repo2RLEnv #461 · log\_parsers: keep Vitest results for paths with spaces](https://github.com/huggingface/Repo2RLEnv/pull/461)
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
@@ -51,22 +51,22 @@ Latest merge · 2027-01-01 (UTC+8) · [Index-Translate #61 · fix(nativelong): r
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/modelscope/FunASR"><picture><img src="./assets/icons/funasr.svg" width="26" align="absmiddle" alt=""></picture> <strong>FunASR</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;21,536</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;21,537</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>5 PRs</strong> merged<br><a href="https://github.com/modelscope/FunASR/pull/4536">#4536</a> fix(train): use scheduler defaults when scheduler_conf is missing or null</summary><div><a href="https://github.com/modelscope/FunASR/pull/4498">#4498</a> fix(train): average the latest saved steps when ranking is unavailable</div><div><a href="https://github.com/modelscope/FunASR/pull/4488">#4488</a> fix(metrics): reject conflicting labels for the same speaker verification trial</div><div><a href="https://github.com/modelscope/FunASR/pull/4473">#4473</a> fix(metrics): count the first utterance in WER when one input has a UTF-8 BOM</div><div><a href="https://github.com/modelscope/FunASR/pull/4435">#4435</a> fix(metrics): reject non-finite speaker scores before computing minDCF</div><a href="https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 5 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/ultralytics/ultralytics"><picture><img src="./assets/icons/ultralytics.svg" width="26" align="absmiddle" alt=""></picture> <strong>Ultralytics</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,665</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;64,666</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/ultralytics/ultralytics/pull/28079">#28079</a> Fix plotting and saving predictions on rotated NumPy images</summary><div><a href="https://github.com/ultralytics/ultralytics/pull/28061">#28061</a> Fix wrong detections when filtering NumPy results with a PyTorch mask</div><a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/openclaw/openclaw"><picture><img src="./assets/icons/openclaw.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenClaw</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,199</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,202</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/openclaw/openclaw/pull/227180">#227180</a> fix: cancel pending child placement when the parent session stops</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/stablyai/orca"><picture><img src="./assets/icons/orca.svg" width="26" align="absmiddle" alt=""></picture> <strong>Orca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;228,088</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;228,125</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/stablyai/orca/pull/72894">#72894</a> fix(jira): resolve moved issues from their old keys and links</td>
   </tr>
   <tr>
@@ -76,7 +76,7 @@ Latest merge · 2027-01-01 (UTC+8) · [Index-Translate #61 · fix(nativelong): r
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/infiniflow/ragflow"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAGFlow</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,457</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,460</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/infiniflow/ragflow/pull/24483">#24483</a> docs(api): describe the pending chunk returned by add requests</td>
   </tr>
   <tr>
@@ -100,7 +100,7 @@ Latest merge · 2027-01-01 (UTC+8) · [Index-Translate #61 · fix(nativelong): r
   <tbody>
   <tr>
     <td valign="middle"><a href="https://github.com/Shubhamsaboo/awesome-llm-apps"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>awesome-llm-apps</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,163</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,166</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1750">#1750</a> fix(release-radar): honor npm GitHub shorthand when choosing the release feed</td>
   </tr>
   <tr>
@@ -125,7 +125,7 @@ Latest merge · 2027-01-01 (UTC+8) · [Index-Translate #61 · fix(nativelong): r
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/rany2/edge-tts"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>edge-tts</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,050</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;13,051</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/rany2/edge-tts/pull/573">#573</a> fix: read --file only once when detecting the text encoding</td>
   </tr>
   <tr>
@@ -150,7 +150,7 @@ Latest merge · 2027-01-01 (UTC+8) · [Index-Translate #61 · fix(nativelong): r
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/vladmandic/sdnext"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>sdnext</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,422</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;7,423</td>
     <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>4 PRs</strong> merged<br><a href="https://github.com/vladmandic/sdnext/pull/5375">#5375</a> fix(cli): keep captioning a directory after skipping a sidecar</summary><div><a href="https://github.com/vladmandic/sdnext/pull/5372">#5372</a> fix(cli): honor the requested frame rate and end trim in video extraction</div><div><a href="https://github.com/vladmandic/sdnext/pull/5370">#5370</a> fix(cli): keep the last image inside a fixed-size grid with borders</div><div><a href="https://github.com/vladmandic/sdnext/pull/5371">#5371</a> test(cli): include the response body in the sdapi info fixture</div><a href="https://github.com/vladmandic/sdnext/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 4 merged PRs ↗</a></details></td>
   </tr>
   <tr>
@@ -200,7 +200,7 @@ Latest merge · 2027-01-01 (UTC+8) · [Index-Translate #61 · fix(nativelong): r
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/modelscope/evalscope"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>evalscope</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,890</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,891</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/modelscope/evalscope/pull/2538">#2538</a> fix(perf): preserve complete embedding requests from line_by_line</td>
   </tr>
   <tr>
@@ -270,7 +270,7 @@ Latest merge · 2027-01-01 (UTC+8) · [Index-Translate #61 · fix(nativelong): r
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/open-thought/reasoning-gym"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>reasoning-gym</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,586</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;1,587</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/open-thought/reasoning-gym/pull/647">#647</a> Reject invalid vertex assignments in graph coloring scores</td>
   </tr>
   <tr>
@@ -321,7 +321,7 @@ Latest merge · 2027-01-01 (UTC+8) · [Index-Translate #61 · fix(nativelong): r
   <tr>
     <td valign="middle"><a href="https://github.com/huggingface/Repo2RLEnv"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Repo2RLEnv</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;918</td>
-    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>2 PRs</strong> merged<br><a href="https://github.com/huggingface/Repo2RLEnv/pull/433">#433</a> log_parsers: keep spaces in pytest subtest paths</summary><div><a href="https://github.com/huggingface/Repo2RLEnv/pull/396">#396</a> pr_runtime: target Go packages before test binary arguments</div><a href="https://github.com/huggingface/Repo2RLEnv/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 2 merged PRs ↗</a></details></td>
+    <td valign="middle"><details><summary><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>3 PRs</strong> merged<br><a href="https://github.com/huggingface/Repo2RLEnv/pull/461">#461</a> log_parsers: keep Vitest results for paths with spaces</summary><div><a href="https://github.com/huggingface/Repo2RLEnv/pull/433">#433</a> log_parsers: keep spaces in pytest subtest paths</div><div><a href="https://github.com/huggingface/Repo2RLEnv/pull/396">#396</a> pr_runtime: target Go packages before test binary arguments</div><a href="https://github.com/huggingface/Repo2RLEnv/pulls?q=is%3Apr+is%3Amerged+author%3AHonorllq">All 3 merged PRs ↗</a></details></td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/david-cortes/contextualbandits"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>contextualbandits</strong></a></td>
