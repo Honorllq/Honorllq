@@ -22,9 +22,9 @@
 ## <picture><img src="./assets/icons/crystal.svg" width="28" align="absmiddle" alt=""></picture> Open source
 
 <!-- contributions:start -->
-**133 merged PRs** across **68 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
+**134 merged PRs** across **69 projects** · [Repositories](https://github.com/Honorllq?tab=repositories&type=source)
 
-Latest merge · 2027-01-01 (UTC+8) · [Repo2RLEnv #461 · log\_parsers: keep Vitest results for paths with spaces](https://github.com/huggingface/Repo2RLEnv/pull/461)
+Latest merge · 2027-01-01 (UTC+8) · [torchinfo #446 · Count partially tied weights once in parameter rows and percentages](https://github.com/TylerYep/torchinfo/pull/446)
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
@@ -61,12 +61,12 @@ Latest merge · 2027-01-01 (UTC+8) · [Repo2RLEnv #461 · log\_parsers: keep Vit
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/openclaw/openclaw"><picture><img src="./assets/icons/openclaw.svg" width="26" align="absmiddle" alt=""></picture> <strong>OpenClaw</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,202</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;397,204</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/openclaw/openclaw/pull/227180">#227180</a> fix: cancel pending child placement when the parent session stops</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/stablyai/orca"><picture><img src="./assets/icons/orca.svg" width="26" align="absmiddle" alt=""></picture> <strong>Orca</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;228,125</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;228,163</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/stablyai/orca/pull/72894">#72894</a> fix(jira): resolve moved issues from their old keys and links</td>
   </tr>
   <tr>
@@ -76,7 +76,7 @@ Latest merge · 2027-01-01 (UTC+8) · [Repo2RLEnv #461 · log\_parsers: keep Vit
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/infiniflow/ragflow"><picture><img src="./assets/icons/mteb.svg" width="26" align="absmiddle" alt=""></picture> <strong>RAGFlow</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,460</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;97,462</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/infiniflow/ragflow/pull/24483">#24483</a> docs(api): describe the pending chunk returned by add requests</td>
   </tr>
   <tr>
@@ -93,14 +93,14 @@ Latest merge · 2027-01-01 (UTC+8) · [Repo2RLEnv #461 · log\_parsers: keep Vit
 </table>
 
 <details>
-<summary><strong>56 more projects</strong></summary>
+<summary><strong>57 more projects</strong></summary>
 
 <table>
   <thead><tr><th align="left" width="205">Project</th><th align="right" width="115">Stars</th><th align="left" width="530">Merged pull requests</th></tr></thead>
   <tbody>
   <tr>
     <td valign="middle"><a href="https://github.com/Shubhamsaboo/awesome-llm-apps"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>awesome-llm-apps</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,166</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;150,167</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1750">#1750</a> fix(release-radar): honor npm GitHub shorthand when choosing the release feed</td>
   </tr>
   <tr>
@@ -160,7 +160,7 @@ Latest merge · 2027-01-01 (UTC+8) · [Repo2RLEnv #461 · log\_parsers: keep Vit
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/modelscope/FunClip"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>FunClip</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;6,752</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;6,753</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/modelscope/FunClip/pull/325">#325</a> Keep 1.25 and 125 distinct when selecting transcript clips</td>
   </tr>
   <tr>
@@ -215,7 +215,7 @@ Latest merge · 2027-01-01 (UTC+8) · [Repo2RLEnv #461 · log\_parsers: keep Vit
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/opengeos/geoai"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>geoai</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,578</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;3,579</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/opengeos/geoai/pull/1198">#1198</a> fix(metrics): accept bfloat16 probability maps in segmentation reports</td>
   </tr>
   <tr>
@@ -229,18 +229,23 @@ Latest merge · 2027-01-01 (UTC+8) · [Repo2RLEnv #461 · log\_parsers: keep Vit
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/ekzhu/datasketch/pull/507">#507</a> Restore HNSW graph state if a distance call fails during hard removal</td>
   </tr>
   <tr>
+    <td valign="middle"><a href="https://github.com/TylerYep/torchinfo"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>torchinfo</strong></a></td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,958</td>
+    <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/TylerYep/torchinfo/pull/446">#446</a> Count partially tied weights once in parameter rows and percentages</td>
+  </tr>
+  <tr>
     <td valign="middle"><a href="https://github.com/bilibili/Index-Translate"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>Index-Translate</strong></a></td>
     <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,389</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/bilibili/Index-Translate/pull/61">#61</a> fix(nativelong): read and write evaluation summaries as UTF-8</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/lumeland/lume"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>lume</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,325</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,326</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/lumeland/lume/pull/893">#893</a> Fix virtual Typst source paths on Windows</td>
   </tr>
   <tr>
     <td valign="middle"><a href="https://github.com/mozilla-ai/any-llm"><picture><img src="./assets/icons/crystal.svg" width="26" align="absmiddle" alt=""></picture> <strong>any-llm</strong></a></td>
-    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,295</td>
+    <td align="right"><picture><img src="./assets/icons/star.svg" width="15" align="absmiddle" alt=""></picture>&#160;2,296</td>
     <td valign="middle"><picture><img src="./assets/icons/merge.svg" width="15" align="absmiddle" alt=""></picture> <strong>1 PR</strong> merged<br><a href="https://github.com/mozilla-ai/any-llm/pull/1861">#1861</a> fix(mistral): preserve supported reasoning effort for Large 4</td>
   </tr>
   <tr>
