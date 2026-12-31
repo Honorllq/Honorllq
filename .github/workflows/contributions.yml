@@ -24,6 +24,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/scripts/update_profile.py
+      - name: Validate the rendered contribution links and SVGs
+        run: python3 -m unittest discover -s .github/scripts -p "test_*.py" -k test_profile_
       - name: Publish changed contributions
         run: |
           if git diff --quiet -- README.md assets/activity.svg; then

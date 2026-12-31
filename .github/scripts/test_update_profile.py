@@ -57,6 +57,21 @@ class ProfilePublicationTest(unittest.TestCase):
                 image = ET.parse(root / filename)
                 self.assertEqual(image.getroot().tag, "{http://www.w3.org/2000/svg}svg")
 
+    def test_profile_totals_match_unique_table_links(self):
+        root = Path(__file__).resolve().parents[2]
+        content = (root / "README.md").read_text(encoding="utf-8")
+        section = content.split(START, 1)[1].split(END, 1)[0]
+        links = re.findall(
+            r'href="https://github\.com/([^/"]+/[^/"]+)/pull/(\d+)"', section
+        )
+        self.assertTrue(links)
+        self.assertEqual(len(links), len(set(links)), "Repeated PR in the table")
+        projects = {name for name, _ in links}
+        self.assertRegex(
+            section.strip(),
+            rf"^\*\*{len(links)} merged PRs?\*\* across \*\*{len(projects)} projects?\*\*",
+        )
+
     def test_only_public_external_merges_reach_the_profile(self):
         content = render(
             [
